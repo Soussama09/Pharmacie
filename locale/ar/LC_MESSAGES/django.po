@@ -1,0 +1,761 @@
+msgid ""
+msgstr ""
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5);\n"
+
+msgid "Votre pharmacie de proximité : pharmacies ouvertes, demande de commande et conseils."
+msgstr "صيدليتك القريبة: اعثر على الصيدليات وأرسل طلبك."
+
+msgid "PharmaCare — Votre santé, tout près"
+msgstr "فارماكير — صحتك بالقرب منك"
+
+msgid "Trouvez une pharmacie ouverte près de vous et envoyez une demande de commande."
+msgstr "اعثر على صيدلية قريبة وأرسل طلبك."
+
+msgid "VOTRE SANTÉ, TOUT PRÈS"
+msgstr "صحتك بالقرب منك"
+
+msgid "Les bons soins,"
+msgstr "الرعاية المناسبة،"
+
+msgid "au"
+msgstr "في"
+
+msgid "bon moment."
+msgstr "الوقت المناسب."
+
+msgid "Repérez une pharmacie ouverte autour de vous et envoyez simplement votre demande de commande."
+msgstr "اعثر على صيدلية قريبة وأرسل طلبك بسهولة."
+
+msgid "Trouver une pharmacie"
+msgstr "ابحث عن صيدلية"
+
+msgid "Passer une commande"
+msgstr "أرسل طلباً"
+
+msgid "Un pharmacien confirme votre demande avant toute préparation."
+msgstr "سيؤكد الصيدلي طلبك قبل تحضيره."
+
+msgid "Illustration de pharmacie"
+msgstr "رسم توضيحي لصيدلية"
+
+msgid "À votre écoute"
+msgstr "نحن هنا لمساعدتك"
+
+msgid "Une équipe de proximité"
+msgstr "فريق قريب منك"
+
+msgid "PHARMACIE"
+msgstr "صيدلية"
+
+msgid "Près de chez vous"
+msgstr "بالقرب منك"
+
+msgid "Pharmacies sur la carte"
+msgstr "صيدليات على الخريطة"
+
+msgid "PRENDRE SOIN, EN TOUTE SIMPLICITÉ"
+msgstr "رعاية صحية بكل سهولة"
+
+msgid "Nos engagements"
+msgstr "ما نقدمه لك"
+
+msgid "Près de vous"
+msgstr "بالقرب منك"
+
+msgid "Localisez les pharmacies voisines"
+msgstr "اعثر على الصيدليات القريبة"
+
+msgid "Horaires visibles"
+msgstr "ساعات العمل"
+
+msgid "Ouvert maintenant, si renseigné"
+msgstr "مفتوحة الآن، عند توفر المعلومات"
+
+msgid "Demande simple"
+msgstr "طلب بسهولة"
+
+msgid "La pharmacie confirme la disponibilité"
+msgstr "الصيدلية تؤكد توفر المنتج"
+
+msgid "AUTOUR DE VOUS"
+msgstr "بالقرب منك"
+
+msgid "Une pharmacie à proximité."
+msgstr "صيدلية قريبة منك."
+
+msgid "Recherchez une adresse ou utilisez votre position pour voir les pharmacies autour de vous."
+msgstr "ابحث عن عنوان أو استخدم موقعك لعرض الصيدليات القريبة."
+
+msgid "CARTE EN DIRECT"
+msgstr "الخريطة المباشرة"
+
+msgid "Ville ou adresse"
+msgstr "المدينة أو العنوان"
+
+msgid "Ville ou adresse au Maroc"
+msgstr "مدينة أو عنوان في المغرب"
+
+msgid "Rechercher"
+msgstr "بحث"
+
+msgid "Me localiser"
+msgstr "حدد موقعي"
+
+msgid "Chargement des pharmacies à proximité…"
+msgstr "جارٍ تحميل الصيدليات القريبة…"
+
+msgid "Afficher uniquement les pharmacies ouvertes maintenant"
+msgstr "اعرض الصيدليات المفتوحة الآن فقط"
+
+msgid "Carte des pharmacies à proximité"
+msgstr "خريطة الصيدليات القريبة"
+
+msgid "Pharmacies proches"
+msgstr "الصيدليات القريبة"
+
+msgid "Recherche en cours…"
+msgstr "جارٍ البحث…"
+
+msgid "Les pharmacies trouvées autour du point choisi apparaîtront ici."
+msgstr "ستظهر هنا الصيدليات القريبة من الموقع المحدد."
+
+msgid "Données cartographiques"
+msgstr "بيانات الخريطة"
+
+msgid "Les horaires et coordonnées sont issus de données cartographiques communautaires et peuvent ne pas être à jour. Appelez la pharmacie pour confirmer."
+msgstr "قد لا تكون ساعات العمل وبيانات الاتصال محدثة. اتصل بالصيدلية للتأكد."
+
+msgid "ASSISTANT PHARMACARE"
+msgstr "مساعد فارماكير"
+
+msgid "IA GEMINI"
+msgstr "مساعد Gemini الذكي"
+
+msgid "Conversation avec l’assistant"
+msgstr "محادثة مع المساعد"
+
+msgid "Une question ? Parlons-en."
+msgstr "لديك سؤال؟ تواصل معنا."
+
+msgid "Posez une question générale ou demandez des informations sur les produits, les pharmacies et les commandes."
+msgstr "اسأل عن الموقع أو المنتجات أو الصيدليات أو الطلبات."
+
+msgid "Les messages sont transmis à Google Gemini pour générer une réponse. N’envoyez pas d’informations personnelles ou médicales. L’assistant ne diagnostique pas et ne donne ni ordonnance ni posologie."
+msgstr "تُرسل الرسائل إلى Google Gemini لإنشاء رد. لا ترسل معلومات شخصية أو طبية. المساعد لا يشخّص ولا يصف الأدوية أو الجرعات."
+
+msgid "Bienvenue ! Je peux répondre à vos questions générales et vous aider avec le site, les produits et les commandes. Pour les conseils médicaux, demandez à un pharmacien."
+msgstr "مرحباً! يمكنني مساعدتك بمعلومات عامة عن الموقع والمنتجات والطلبات. للاستشارة الطبية، اسأل الصيدلي."
+
+msgid "Votre question"
+msgstr "سؤالك"
+
+msgid "Écrivez votre question…"
+msgstr "اكتب سؤالك…"
+
+msgid "Envoyer"
+msgstr "إرسال"
+
+msgid "VOTRE DEMANDE, EN QUELQUES INSTANTS"
+msgstr "أرسل طلبك في خطوات بسيطة"
+
+msgid "Besoin de quelque chose ?"
+msgstr "هل تحتاج إلى شيء؟"
+
+msgid "On s’en occupe."
+msgstr "نحن هنا لمساعدتك."
+
+msgid "Indiquez-nous ce qu’il vous faut et comment vous joindre. La pharmacie vous appellera pour vérifier la disponibilité et les modalités."
+msgstr "أخبرنا بما تحتاجه وكيفية التواصل معك. ستتصل بك الصيدلية لتأكيد التوفر والتفاصيل."
+
+msgid "Vous décrivez"
+msgstr "أخبرنا"
+
+msgid "Votre besoin et votre adresse"
+msgstr "بما تحتاجه وعنوانك"
+
+msgid "On vous rappelle"
+msgstr "نتصل بك"
+
+msgid "Pour confirmer les détails"
+msgstr "لتأكيد التفاصيل"
+
+msgid "Vous choisissez"
+msgstr "اختر ما يناسبك"
+
+msgid "Retrait ou livraison, selon disponibilité"
+msgstr "الاستلام أو التوصيل حسب التوفر"
+
+msgid "Vos informations servent uniquement à traiter cette demande."
+msgstr "تُستخدم معلوماتك لمعالجة هذا الطلب فقط."
+
+msgid "DEMANDE DE COMMANDE"
+msgstr "طلب منتج"
+
+msgid "Parlons de vos besoins"
+msgstr "أخبرنا باحتياجاتك"
+
+msgid "Aucune pharmacie choisie — vous pouvez en sélectionner une sur la carte."
+msgstr "لم تختر صيدلية بعد — يمكنك اختيار واحدة من الخريطة."
+
+msgid "Votre nom"
+msgstr "اسمك"
+
+msgid "Téléphone"
+msgstr "الهاتف"
+
+msgid "Adresse"
+msgstr "العنوان"
+
+msgid "Votre demande"
+msgstr "طلبك"
+
+msgid "Un détail à ajouter ?"
+msgstr "هل لديك تفاصيل إضافية؟"
+
+msgid "facultatif"
+msgstr "اختياري"
+
+msgid "Envoyer ma demande"
+msgstr "إرسال طلبي"
+
+msgid "Ceci est une demande, pas une confirmation de commande. Ne partagez pas d’informations médicales sensibles dans les commentaires."
+msgstr "هذا طلب وليس تأكيداً للشراء. لا تشارك معلومات طبية حساسة في التعليقات."
+
+msgid "Un conseil ou une question ?"
+msgstr "هل لديك سؤال؟"
+
+msgid "Pour toute urgence médicale, contactez les services d’urgence de votre région."
+msgstr "في الحالات الطارئة، اتصل بخدمات الطوارئ المحلية."
+
+msgid "Nous écrire"
+msgstr "راسلنا"
+
+msgid "Catalogue — PharmaCare"
+msgstr "المنتجات — فارماكير"
+
+msgid "Découvrez les produits du catalogue et envoyez une demande à votre pharmacie."
+msgstr "تصفح المنتجات وأرسل طلباً إلى الصيدلية."
+
+msgid "LE CATALOGUE"
+msgstr "المنتجات"
+
+msgid "Les essentiels,"
+msgstr "احتياجاتك اليومية،"
+
+msgid "près de chez vous."
+msgstr "بالقرب منك."
+
+msgid "Parcourez les produits du catalogue, renseignez-vous auprès de votre pharmacie et envoyez une demande."
+msgstr "تصفح المنتجات واسأل الصيدلية عنها ثم أرسل طلبك."
+
+msgid "Faire une demande"
+msgstr "أرسل طلباً"
+
+msgid "Rechercher un produit"
+msgstr "ابحث عن منتج"
+
+msgid "Rechercher un produit ou une catégorie"
+msgstr "ابحث عن منتج أو فئة"
+
+msgid "Effacer"
+msgstr "مسح"
+
+msgid "NOTRE SÉLECTION"
+msgstr "مختاراتنا"
+
+msgid "Pour prendre soin de vous."
+msgstr "للعناية بصحتك."
+
+msgid "produit"
+msgstr "منتج"
+
+msgid "produits"
+msgstr "منتجات"
+
+msgid "Prix à confirmer"
+msgstr "السعر يُؤكد من الصيدلية"
+
+msgid "Demander ce produit"
+msgstr "اطلب هذا المنتج"
+
+msgid "Aucun produit ne correspond à cette recherche."
+msgstr "لا توجد منتجات مطابقة لبحثك."
+
+msgid "Contact — PharmaCare"
+msgstr "اتصل بنا — فارماكير"
+
+msgid "Contactez l’équipe PharmaCare pour une question sur le site ou nos services."
+msgstr "تواصل مع فريق فارماكير للاستفسار عن الموقع أو خدماتنا."
+
+msgid "NOUS CONTACTER"
+msgstr "اتصل بنا"
+
+msgid "On est là"
+msgstr "نحن هنا"
+
+msgid "pour vous."
+msgstr "من أجلك."
+
+msgid "Comment pouvons-nous vous aider ?"
+msgstr "كيف يمكننا مساعدتك؟"
+
+msgid "Écrivez-nous"
+msgstr "راسلنا"
+
+msgid "Envoyer le message"
+msgstr "إرسال الرسالة"
+
+msgid "Suivi de commande — PharmaCare"
+msgstr "تتبع الطلب — فارماكير"
+
+msgid "NOS SERVICES"
+msgstr "خدماتنا"
+
+msgid "LOCALISATION"
+msgstr "الموقع"
+
+msgid "SUIVI"
+msgstr "التتبع"
+
+msgid "CONTACT"
+msgstr "اتصل بنا"
+
+msgid "Important"
+msgstr "مهم"
+
+msgid "ACCÈS SÉCURISÉ"
+msgstr "دخول آمن"
+
+msgid "IDENTIFICATION"
+msgstr "تسجيل الدخول"
+
+msgid "Se connecter"
+msgstr "دخول"
+
+msgid "Pas encore de compte ?"
+msgstr "ليس لديك حساب؟"
+
+msgid "Créer un compte"
+msgstr "إنشاء حساب"
+
+msgid "NOUVEAU COMPTE"
+msgstr "حساب جديد"
+
+msgid "Créer mon compte"
+msgstr "إنشاء حسابي"
+
+msgid "Vous avez déjà un compte ?"
+msgstr "لديك حساب بالفعل؟"
+
+msgid "Accueil PharmaCare"
+msgstr "الصفحة الرئيسية لفارماكير"
+
+msgid "Navigation principale"
+msgstr "القائمة الرئيسية"
+
+msgid "Pharmacies"
+msgstr "الصيدليات"
+
+msgid "Catalogue"
+msgstr "المنتجات"
+
+msgid "Panier"
+msgstr "السلة"
+
+msgid "Services"
+msgstr "الخدمات"
+
+msgid "Contact"
+msgstr "اتصل بنا"
+
+msgid "Menu"
+msgstr "القائمة"
+
+msgid "Navigation mobile"
+msgstr "قائمة الهاتف"
+
+msgid "Suivi de commande"
+msgstr "تتبع الطلب"
+
+msgid "Mon espace"
+msgstr "حسابي"
+
+msgid "Déconnexion"
+msgstr "تسجيل الخروج"
+
+msgid "Connexion"
+msgstr "تسجيل الدخول"
+
+msgid "Langue"
+msgstr "اللغة"
+
+msgid "Fait avec soin au Maroc"
+msgstr "صُنع بعناية في المغرب"
+
+msgid "© %(year)s PharmaCare · Prenez soin de vous."
+msgstr "© %(year)s فارماكير · اعتنِ بصحتك."
+
+msgid "Nom d’utilisateur ou adresse e-mail"
+msgstr "اسم المستخدم أو البريد الإلكتروني"
+
+msgid "Mot de passe"
+msgstr "كلمة المرور"
+
+msgid "Adresse e-mail"
+msgstr "البريد الإلكتروني"
+
+msgid "Nom d’utilisateur"
+msgstr "اسم المستخدم"
+
+msgid "Confirmer le mot de passe"
+msgstr "تأكيد كلمة المرور"
+
+msgid "Cette adresse e-mail est déjà utilisée."
+msgstr "هذا البريد الإلكتروني مستخدم بالفعل."
+
+msgid "Nom complet"
+msgstr "الاسم الكامل"
+
+msgid "Informations complémentaires"
+msgstr "معلومات إضافية"
+
+msgid "Sujet"
+msgstr "الموضوع"
+
+msgid "Message"
+msgstr "الرسالة"
+
+msgid "Référence de suivi"
+msgstr "رقم التتبع"
+
+msgid "Téléphone utilisé pour la demande"
+msgstr "رقم الهاتف المستخدم في الطلب"
+
+msgid "statut"
+msgstr "الحالة"
+
+msgid "demande de commande"
+msgstr "طلب"
+
+msgid "demandes de commande"
+msgstr "الطلبات"
+
+msgid "message de contact"
+msgstr "رسالة تواصل"
+
+msgid "messages de contact"
+msgstr "رسائل التواصل"
+
+msgid "Nouvelle"
+msgstr "جديد"
+
+msgid "Contactée"
+msgstr "تم التواصل"
+
+msgid "Terminée"
+msgstr "مكتمل"
+
+msgid "Message invalide."
+msgstr "الرسالة غير صالحة."
+
+msgid "Conversation invalide."
+msgstr "المحادثة غير صالحة."
+
+msgid "Assistant non configuré. Ajoutez GEMINI_API_KEY dans les variables d’environnement du serveur."
+msgstr "المساعد غير مُعدّ. أضف GEMINI_API_KEY إلى متغيرات بيئة الخادم."
+
+msgid "Trop de questions en peu de temps. Réessayez dans une minute."
+msgstr "أرسلت أسئلة كثيرة خلال وقت قصير. حاول مجدداً بعد دقيقة."
+
+msgid "Limite IA atteinte. Réessayez plus tard."
+msgstr "تم بلوغ حد استخدام الذكاء الاصطناعي. حاول لاحقاً."
+
+msgid "Assistant temporairement indisponible."
+msgstr "المساعد غير متاح مؤقتاً."
+
+msgid "Connexion à l’assistant impossible. Réessayez plus tard."
+msgstr "تعذر الاتصال بالمساعد. حاول لاحقاً."
+
+msgid "Réponse IA invalide. Réessayez plus tard."
+msgstr "رد المساعد غير صالح. حاول لاحقاً."
+
+msgid "L’assistant n’a pas pu répondre à cette question."
+msgstr "تعذر على المساعد الإجابة عن هذا السؤال."
+
+msgid "Votre message a bien été envoyé. Merci de nous avoir contactés."
+msgstr "تم إرسال رسالتك بنجاح. شكراً لتواصلك معنا."
+
+msgid "Coordonnées de recherche invalides."
+msgstr "إحداثيات البحث غير صالحة."
+
+msgid "La recherche des pharmacies est disponible au Maroc."
+msgstr "البحث عن الصيدليات متاح في المغرب."
+
+msgid "Le service cartographique est temporairement indisponible."
+msgstr "خدمة الخرائط غير متاحة مؤقتاً."
+
+msgid "votre demande ?"
+msgstr "طلبك؟"
+
+msgid "Saisissez la référence reçue après l’envoi et le numéro de téléphone utilisé."
+msgstr "أدخل رقم التتبع الذي وصلك ورقم الهاتف المستخدم في الطلب."
+
+msgid "Retrouver ma demande"
+msgstr "العثور على طلبي"
+
+msgid "Vérifier le statut"
+msgstr "تحقق من الحالة"
+
+msgid "Aucune demande trouvée pour ces informations. Vérifiez la référence et le téléphone puis réessayez."
+msgstr "لم نعثر على طلب بهذه المعلومات. تحقق من رقم التتبع والهاتف ثم حاول مجدداً."
+
+msgid "Votre demande a bien été retrouvée."
+msgstr "تم العثور على طلبك."
+
+msgid "Référence :"
+msgstr "رقم التتبع:"
+
+msgid "Reçue le"
+msgstr "تاريخ الاستلام"
+
+msgid "La pharmacie doit encore vous contacter pour confirmer la disponibilité."
+msgstr "ستتواصل معك الصيدلية لتأكيد توفر المنتج."
+
+msgid "Pour protéger vos informations, le suivi ne montre aucun détail sur les produits demandés."
+msgstr "لحماية معلوماتك، لا يعرض التتبع تفاصيل المنتجات المطلوبة."
+
+msgid "Un accompagnement"
+msgstr "رعاية"
+
+msgid "de proximité."
+msgstr "قريبة منك."
+
+msgid "Des informations utiles pour trouver une pharmacie et lui transmettre votre demande."
+msgstr "معلومات مفيدة للعثور على صيدلية وإرسال طلبك إليها."
+
+msgid "Pharmacies près de vous"
+msgstr "صيدليات بالقرب منك"
+
+msgid "Consultez la carte, cherchez une ville et repérez les pharmacies répertoriées à proximité. Les horaires s’affichent quand ils sont disponibles."
+msgstr "استعرض الخريطة وابحث عن مدينة وصيدليات قريبة. تظهر ساعات العمل عند توفرها."
+
+msgid "Voir la carte"
+msgstr "عرض الخريطة"
+
+msgid "Décrivez votre besoin"
+msgstr "أخبرنا بما تحتاجه"
+
+msgid "Envoyez votre demande avec vos coordonnées. La pharmacie doit confirmer la disponibilité et les modalités avant toute commande."
+msgstr "أرسل طلبك وبيانات التواصل. يجب على الصيدلية تأكيد التوفر والتفاصيل قبل إتمام الطلب."
+
+msgid "Suivez votre demande"
+msgstr "تتبع طلبك"
+
+msgid "Retrouvez le statut de votre demande à l’aide de la référence reçue et du numéro de téléphone utilisé."
+msgstr "تحقق من حالة طلبك باستخدام رقم التتبع ورقم الهاتف."
+
+msgid "Suivre une demande"
+msgstr "تتبع طلباً"
+
+msgid "Une question ?"
+msgstr "لديك سؤال؟"
+
+msgid "Envoyez-nous un message pour une question sur le site ou son fonctionnement. Pour un conseil de santé, adressez-vous à un pharmacien."
+msgstr "أرسل لنا رسالة حول الموقع. للاستشارة الصحية، تواصل مع الصيدلي."
+
+msgid "Nous contacter"
+msgstr "تواصل معنا"
+
+msgid "Ce site ne remplace pas un avis médical. En cas d’urgence, contactez immédiatement les services d’urgence de votre région."
+msgstr "هذا الموقع لا يُغني عن الاستشارة الطبية. في حالات الطوارئ، اتصل بخدمات الطوارئ المحلية فوراً."
+
+msgid "Une question sur le site ou nos services ? Envoyez-nous un message et nous vous répondrons dès que possible."
+msgstr "هل لديك سؤال عن الموقع أو خدماتنا؟ أرسل لنا رسالة وسنرد عليك في أقرب وقت."
+
+msgid "Pour les horaires, le stock ou une question sur un médicament, contactez directement la pharmacie concernée depuis la carte."
+msgstr "للاستفسار عن ساعات العمل أو المخزون أو الأدوية، تواصل مباشرة مع الصيدلية عبر الخريطة."
+
+msgid "Urgence médicale ?"
+msgstr "حالة طبية طارئة؟"
+
+msgid "Ce formulaire n’est pas destiné aux urgences. Contactez les services d’urgence de votre région."
+msgstr "هذا النموذج ليس للطوارئ. اتصل بخدمات الطوارئ المحلية."
+
+msgid "Vos coordonnées servent uniquement à répondre à votre message."
+msgstr "تُستخدم بياناتك للرد على رسالتك فقط."
+
+msgid "ESPACE PERSONNEL"
+msgstr "الحساب الشخصي"
+
+msgid "Bienvenue,"
+msgstr "مرحباً،"
+
+msgid "Administrateur"
+msgstr "المسؤول"
+
+msgid "Client"
+msgstr "العميل"
+
+msgid "Statut"
+msgstr "الحالة"
+
+msgid "Dernière connexion"
+msgstr "آخر تسجيل دخول"
+
+msgid "Première connexion"
+msgstr "أول تسجيل دخول"
+
+msgid "Retour au site"
+msgstr "العودة إلى الموقع"
+
+msgid "Se déconnecter"
+msgstr "تسجيل الخروج"
+
+msgid "Demandes récentes"
+msgstr "الطلبات الأخيرة"
+
+msgid "Aucune demande pour le moment."
+msgstr "لا توجد طلبات حالياً."
+
+msgid "Commandes récentes"
+msgstr "الطلبات الأخيرة"
+
+msgid "Aucune commande pour le moment."
+msgstr "لا توجد طلبات حالياً."
+
+msgid "Catalogue produits"
+msgstr "كتالوج المنتجات"
+
+msgid "Ajouter un produit"
+msgstr "إضافة منتج"
+
+msgid "Gérer les produits"
+msgstr "إدارة المنتجات"
+
+msgid "Modifier"
+msgstr "تعديل"
+
+msgid "Aucun produit enregistré."
+msgstr "لا توجد منتجات مسجلة."
+
+msgid "Le paiement se fait à la livraison, en espèces. La pharmacie confirme la préparation avant le départ."
+msgstr "الدفع نقداً عند الاستلام. تؤكد الصيدلية تجهيز الطلب قبل إرساله."
+
+msgid "Votre panier est vide."
+msgstr "سلة التسوق فارغة."
+
+msgid "Voir le catalogue"
+msgstr "عرض المنتجات"
+
+msgid "en stock"
+msgstr "متوفر"
+
+msgid "Quantité"
+msgstr "الكمية"
+
+msgid "Total"
+msgstr "المجموع"
+
+msgid "Mettre à jour"
+msgstr "تحديث"
+
+msgid "Retirer"
+msgstr "إزالة"
+
+msgid "Livraison"
+msgstr "التوصيل"
+
+msgid "Paiement"
+msgstr "الدفع"
+
+msgid "Paiement à la livraison"
+msgstr "الدفع عند الاستلام"
+
+msgid "Valider la commande"
+msgstr "تأكيد الطلب"
+
+msgid "Produit ajouté au panier."
+msgstr "تمت إضافة المنتج إلى السلة."
+
+msgid "Stock insuffisant pour cette quantité."
+msgstr "المخزون غير كافٍ لهذه الكمية."
+
+msgid "Commande enregistrée. Conservez cette référence : %(reference)s."
+msgstr "تم تسجيل طلبك. احتفظ برقم التتبع: %(reference)s."
+
+msgid "Votre demande a bien été envoyée. Gardez cette référence pour suivre votre demande : %(reference)s."
+msgstr "تم إرسال طلبك بنجاح. احتفظ بهذا الرقم لتتبع طلبك: %(reference)s."
+
+msgid "Ex. Sara El Amrani"
+msgstr "مثال: سارة العمراني"
+
+msgid "vous@exemple.com"
+msgstr "name@example.com"
+
+msgid "Quartier, rue et ville au Maroc"
+msgstr "الحي والشارع والمدينة في المغرب"
+
+msgid "Nom du produit et quantité souhaitée"
+msgstr "اسم المنتج والكمية المطلوبة"
+
+msgid "Détails utiles pour préparer votre demande (facultatif)"
+msgstr "تفاصيل تساعد في تجهيز طلبك (اختياري)"
+
+msgid "Écrivez votre message ici…"
+msgstr "اكتب رسالتك هنا…"
+
+msgid "nom arabe"
+msgstr "الاسم بالعربية"
+
+msgid "catégorie arabe"
+msgstr "الفئة بالعربية"
+
+msgid "description arabe"
+msgstr "الوصف بالعربية"
+
+msgid "Les prix affichés sont à confirmer auprès de la pharmacie. La disponibilité des produits est également à vérifier; les médicaments soumis à prescription nécessitent une ordonnance valide."
+msgstr "يجب تأكيد الأسعار وتوفر المنتجات لدى الصيدلية. الأدوية التي تتطلب وصفة طبية لا تُصرف إلا بوصفة صالحة."
+
+msgid "Ajouter au panier"
+msgstr "أضف إلى السلة"
+
+msgid "Rupture de stock"
+msgstr "نفد المخزون"
+
+msgid "Panier — PharmaCare"
+msgstr "السلة — فارماكير"
+
+msgid "VOTRE PANIER"
+msgstr "سلة التسوق"
+
+msgid "Vos produits,"
+msgstr "منتجاتك،"
+
+msgid "prêts à partir."
+msgstr "جاهزة للطلب."
+
+msgid "Produits"
+msgstr "المنتجات"
+
+msgid "Créer un"
+msgstr "أنشئ"
+
+msgid "compte"
+msgstr "حساباً"
+
+msgid "Inscrivez-vous pour accéder à votre espace client."
+msgstr "سجّل للوصول إلى حسابك."
+
+msgid "Créez votre compte client PharmaCare."
+msgstr "أنشئ حسابك في فارماكير."
+
+msgid "Utilisez votre compte PharmaCare pour accéder à votre espace."
+msgstr "استخدم حساب فارماكير للوصول إلى حسابك."
+
+msgid "INSCRIPTION"
+msgstr "إنشاء حساب"
+

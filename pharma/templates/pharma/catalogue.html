@@ -1,0 +1,178 @@
+{% extends "pharma/base.html" %}
+{% load i18n static %}
+{% block title %}{% trans "Catalogue — PharmaCare" %}{% endblock %}
+{% block description %}{% trans "Découvrez les produits du catalogue et envoyez une demande à votre pharmacie." %}{% endblock %}
+{% block content %}
+  <section class="catalog-marketplace">
+    <div class="catalog-hero-inner">
+      <div class="catalog-intro">
+        <span class="catalog-eyebrow">{% if arabic %}تسوّق من PharmaCare{% elif english %}SHOP PHARMACARE{% else %}LA BOUTIQUE PHARMACARE{% endif %}</span>
+        <h1>{% if arabic %}كل ما تحتاجه لصحتك{% elif english %}Everyday care, made simple{% else %}Tout pour prendre soin de vous{% endif %}</h1>
+        <p>{% if arabic %}تصفّح المنتجات المتوفرة لدى الصيدليات القريبة منك.{% elif english %}Browse everyday essentials from your local pharmacy.{% else %}Parcourez les essentiels proposés par votre pharmacie de proximité.{% endif %}</p>
+      </div>
+      <form method="get" class="catalog-search" role="search">
+        {% if category %}<input type="hidden" name="category" value="{{ category }}">{% endif %}
+        {% if sort %}<input type="hidden" name="sort" value="{{ sort }}">{% endif %}
+        <label class="sr-only" for="catalog-query">{% trans "Rechercher un produit" %}</label>
+        <input id="catalog-query" type="search" name="q" value="{{ query }}" list="catalog-search-history" placeholder="{% if arabic %}ابحث عن منتج أو فئة{% elif english %}Search products or categories{% else %}Rechercher un produit ou une catégorie{% endif %}">
+        <datalist id="catalog-search-history"></datalist>
+        <button type="submit" class="button button-primary">{% if arabic %}بحث{% elif english %}Search{% else %}Rechercher{% endif %}</button>
+      </form>
+      <a class="text-link" href="{% url 'offline_page' %}">{% if arabic %}فتح نسخة الكتالوج دون اتصال{% elif english %}Open the offline catalogue{% else %}Ouvrir le catalogue hors ligne{% endif %}</a>
+    </div>
+  </section>
+
+  <section class="catalog-content">
+    {% if messages %}
+      {% for message in messages %}
+        <div class="form-success" role="status">{{ message }}</div>
+      {% endfor %}
+    {% endif %}
+
+    <nav class="catalog-category-rail" aria-label="{% if arabic %}الفئات{% elif english %}Categories{% else %}Catégories{% endif %}">
+      <a class="catalog-category-chip {% if not category %}is-selected{% endif %}" href="{% url 'catalogue' %}{% if query %}?q={{ query|urlencode }}{% endif %}">
+        {% if arabic %}كل المنتجات{% elif english %}All products{% else %}Tous les produits{% endif %}
+      </a>
+      {% for item in categories %}
+        <a class="catalog-category-chip {% if category == item %}is-selected{% endif %}" href="?category={{ item|urlencode }}{% if query %}&amp;q={{ query|urlencode }}{% endif %}{% if sort %}&amp;sort={{ sort|urlencode }}{% endif %}">{{ item }}</a>
+      {% endfor %}
+    </nav>
+
+    <div class="catalog-layout">
+      <aside class="catalog-sidebar">
+        <h2>{% if arabic %}الفئات{% elif english %}Categories{% else %}Catégories{% endif %}</h2>
+        <a class="catalog-sidebar-link {% if not category %}is-selected{% endif %}" href="{% url 'catalogue' %}{% if query %}?q={{ query|urlencode }}{% endif %}">{% if arabic %}كل المنتجات{% elif english %}All products{% else %}Tous les produits{% endif %}</a>
+        {% for item in categories %}
+          <a class="catalog-sidebar-link {% if category == item %}is-selected{% endif %}" href="?category={{ item|urlencode }}{% if query %}&amp;q={{ query|urlencode }}{% endif %}{% if sort %}&amp;sort={{ sort|urlencode }}{% endif %}">{{ item }}</a>
+        {% endfor %}
+      </aside>
+
+      <div class="catalog-results">
+        <div class="catalog-toolbar">
+          <div>
+            <h2>{% if category %}{{ category }}{% elif query %}{{ query }}{% elif arabic %}تسوّق المنتجات{% elif english %}Shop products{% else %}Tous les produits{% endif %}</h2>
+            {% if products|length == 1 %}
+              <span class="catalog-count">1 {% if arabic %}منتج{% elif english %}product{% else %}produit{% endif %}</span>
+            {% else %}
+              <span class="catalog-count">{{ products|length }} {% if arabic %}منتجات{% elif english %}products{% else %}produits{% endif %}</span>
+            {% endif %}
+          </div>
+          <form method="get" class="catalog-sort">
+            {% if query %}<input type="hidden" name="q" value="{{ query }}">{% endif %}
+            {% if category %}<input type="hidden" name="category" value="{{ category }}">{% endif %}
+            <label for="catalog-sort">{% if arabic %}ترتيب حسب{% elif english %}Sort by{% else %}Trier par{% endif %}</label>
+            <select id="catalog-sort" name="sort">
+              <option value="" {% if not sort %}selected{% endif %}>{% if arabic %}الأكثر صلة{% elif english %}Relevance{% else %}Pertinence{% endif %}</option>
+              <option value="price_asc" {% if sort == 'price_asc' %}selected{% endif %}>{% if arabic %}السعر: من الأقل{% elif english %}Price: low to high{% else %}Prix : croissant{% endif %}</option>
+              <option value="price_desc" {% if sort == 'price_desc' %}selected{% endif %}>{% if arabic %}السعر: من الأعلى{% elif english %}Price: high to low{% else %}Prix : décroissant{% endif %}</option>
+              <option value="newest" {% if sort == 'newest' %}selected{% endif %}>{% if arabic %}الأحدث{% elif english %}Newest{% else %}Nouveautés{% endif %}</option>
+            </select>
+            <button type="submit" class="button button-outline">{% if arabic %}تطبيق{% elif english %}Apply{% else %}Appliquer{% endif %}</button>
+          </form>
+        </div>
+
+        {% if products %}
+          <div class="product-grid">
+      {% for product in products %}
+        <article class="product-card fluid-glass">
+          <div class="product-illustration product-illustration-{{ forloop.counter }}">
+            {% if product.photo %}
+              <img src="{{ product.photo.url }}" alt="{% if arabic and product.name_ar %}{{ product.name_ar }}{% elif english and product.name_en %}{{ product.name_en }}{% else %}{{ product.name }}{% endif %}" loading="lazy" decoding="async">
+            {% elif product.image %}
+              <img src="{% static product.image %}" alt="{% if arabic and product.name_ar %}{{ product.name_ar }}{% elif english and product.name_en %}{{ product.name_en }}{% else %}{{ product.name }}{% endif %}" loading="lazy" decoding="async">
+            {% else %}
+              <span aria-hidden="true">
+                <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 5v14M5 12h14"/>
+                </svg>
+              </span>
+            {% endif %}
+            <span class="product-category-tag">{% if arabic and product.category_ar %}{{ product.category_ar }}{% elif english and product.category_en %}{{ product.category_en }}{% else %}{{ product.category }}{% endif %}</span>
+          </div>
+          <div class="product-details">
+            <span class="product-category sr-only">{% if arabic and product.category_ar %}{{ product.category_ar }}{% elif english and product.category_en %}{{ product.category_en }}{% else %}{{ product.category }}{% endif %}</span>
+            <h3>{% if arabic and product.name_ar %}{{ product.name_ar }}{% elif english and product.name_en %}{{ product.name_en }}{% else %}{{ product.name }}{% endif %}</h3>
+            <p>{% if arabic and product.description_ar %}{{ product.description_ar }}{% elif english and product.description_en %}{{ product.description_en }}{% else %}{{ product.description }}{% endif %}</p>
+            <div class="product-meta-row">
+              <div class="product-price-box">
+                <span class="product-price">{% if product.price %}{{ product.price|floatformat:2 }} MAD{% else %}{% trans "Prix à confirmer" %}{% endif %}</span>
+              </div>
+              <span class="product-stock {% if product.stock %}in-stock{% else %}out-of-stock{% endif %}">
+                <span class="stock-dot" aria-hidden="true"></span>
+                {% if product.stock %}{{ product.stock }} {% trans "en stock" %}{% else %}{% trans "Rupture de stock" %}{% endif %}
+              </span>
+            </div>
+            {% if product.cheaper_generic_alternatives %}
+              <div class="generic-alternative">
+                <strong>{% if arabic %}بدائل أقل سعراً{% elif english %}Verified lower-cost options{% else %}Alternatives génériques moins chères{% endif %}</strong>
+                <small>{% if arabic %}ليست بديلاً تلقائياً؛ استشر الصيدلي.{% elif english %}Not an automatic substitution. Ask a pharmacist before switching.{% else %}Ne remplacez pas automatiquement votre produit; demandez confirmation à un pharmacien.{% endif %}</small>
+                {% for alternative in product.cheaper_generic_alternatives %}
+                  <div class="generic-alternative-item">
+                    <span>{% if arabic and alternative.name_ar %}{{ alternative.name_ar }}{% elif english and alternative.name_en %}{{ alternative.name_en }}{% else %}{{ alternative.name }}{% endif %} · {{ alternative.price|floatformat:2 }} MAD</span>
+                    {% if alternative.stock %}
+                      <form method="post" action="{% url 'add_to_cart' %}">
+                        {% csrf_token %}
+                        <input type="hidden" name="product_id" value="{{ alternative.pk }}">
+                        <input type="hidden" name="next" value="{{ request.get_full_path }}">
+                        <button class="text-link" type="submit">{% if arabic %}إضافة{% elif english %}Add{% else %}Ajouter{% endif %}</button>
+                      </form>
+                    {% endif %}
+                  </div>
+                {% endfor %}
+              </div>
+            {% endif %}
+            {% if product.can_purchase %}
+              <form method="post" action="{% url 'add_to_cart' %}">
+                {% csrf_token %}
+                <input type="hidden" name="product_id" value="{{ product.pk }}">
+                <input type="hidden" name="next" value="{{ request.get_full_path }}">
+                <button type="submit" class="button button-primary add-to-cart-btn">
+                  <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="9" cy="21" r="1"/>
+                    <circle cx="20" cy="21" r="1"/>
+                    <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                  </svg>
+                  <span>{% trans "Ajouter au panier" %}</span>
+                </button>
+              </form>
+            {% else %}
+              <a class="button button-outline demand-btn" href="{% url 'home' %}?produit={% if arabic and product.name_ar %}{{ product.name_ar|urlencode }}{% elif english and product.name_en %}{{ product.name_en|urlencode }}{% else %}{{ product.name|urlencode }}{% endif %}#commande">
+                <span>{% trans "Demander ce produit" %}</span>
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7"/>
+                </svg>
+              </a>
+            {% endif %}
+            <details class="local-reminder">
+              <summary>{% if arabic %}إضافة تذكير محلي{% elif english %}Add a local reminder{% else %}Ajouter un rappel local{% endif %}</summary>
+              <form class="local-reminder-form" data-product-name="{% if arabic and product.name_ar %}{{ product.name_ar }}{% elif english and product.name_en %}{{ product.name_en }}{% else %}{{ product.name }}{% endif %}">
+                <label for="reminder-time-{{ product.pk }}">{% if arabic %}الوقت{% elif english %}Time{% else %}Heure{% endif %}</label>
+                <input id="reminder-time-{{ product.pk }}" type="time" name="time" required>
+                <button type="submit" class="button button-outline">{% if arabic %}حفظ{% elif english %}Save{% else %}Enregistrer{% endif %}</button>
+              </form>
+            </details>
+          </div>
+        </article>
+      {% endfor %}
+          </div>
+        {% else %}
+          <div class="empty-result">
+            <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/>
+              <path d="m21 21-4.3-4.3"/>
+            </svg>
+            <p>{% trans "Aucun produit ne correspond à cette recherche." %}</p>
+          </div>
+        {% endif %}
+      </div>
+    </div>
+
+    <p class="page-disclaimer">{% trans "Les prix affichés sont à confirmer auprès de la pharmacie. La disponibilité des produits est également à vérifier; les médicaments soumis à prescription nécessitent une ordonnance valide." %}</p>
+    <section class="local-reminders dashboard-panel fluid-glass" aria-labelledby="local-reminders-title">
+      <h2 id="local-reminders-title">{% if arabic %}تذكيرات هذا الجهاز{% elif english %}Reminders on this device{% else %}Rappels sur cet appareil{% endif %}</h2>
+      <p class="helper-text">{% if arabic %}التذكيرات وسجل البحث محفوظان محلياً فقط. يجب أن يبقى الموقع مفتوحاً وقت التذكير، ولا تحدد هذه الميزة الجرعات أو أوقات العلاج.{% elif english %}Reminders and search history stay in this browser only. Keep the site open at reminder time. This tool does not set doses or treatment schedules.{% else %}Les rappels et l’historique restent dans ce navigateur. Gardez le site ouvert à l’heure prévue. Cet outil ne définit ni dose ni traitement.{% endif %}</p>
+      <ul class="data-list" id="local-reminder-list" aria-live="polite"></ul>
+      <p id="local-reminder-status" role="status" aria-live="polite"></p>
+    </section>
+  </section>
+{% endblock %}

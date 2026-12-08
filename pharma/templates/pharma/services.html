@@ -1,0 +1,92 @@
+{% extends "pharma/base.html" %}
+{% load i18n %}
+{% block title %}{% trans "Nos services — PharmaCare" %}{% endblock %}
+{% block description %}{% trans "Découvrez les services proposés par PharmaCare et contactez une pharmacie de proximité." %}{% endblock %}
+{% block content %}
+  <section class="page-hero">
+    <div class="page-hero-inner">
+      <div class="eyebrow"><span class="pulse-dot" aria-hidden="true"></span> {% trans "NOS SERVICES" %}</div>
+      <h1>{% trans "Un accompagnement" %} <span>{% trans "de proximité." %}</span></h1>
+      <p>{% trans "Des informations utiles pour trouver une pharmacie et lui transmettre votre demande." %}</p>
+    </div>
+  </section>
+
+  <section class="page-content">
+    <div class="service-grid">
+      <article class="service-card fluid-glass">
+        <span class="service-icon" aria-hidden="true">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+            <circle cx="12" cy="10" r="3"/>
+          </svg>
+        </span>
+        <span class="product-category">{% trans "LOCALISATION" %}</span>
+        <h2>{% trans "Pharmacies près de vous" %}</h2>
+        <p>{% trans "Consultez la carte, cherchez une ville et repérez les pharmacies répertoriées à proximité. Les horaires s’affichent quand ils sont disponibles." %}</p>
+        <a href="{% url 'home' %}#pharmacies">
+          <span>{% trans "Voir la carte" %}</span>
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14M13 5l7 7-7 7"/>
+          </svg>
+        </a>
+      </article>
+
+      <article class="service-card fluid-glass">
+        <span class="service-icon" aria-hidden="true">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 5v14M5 12h14"/>
+          </svg>
+        </span>
+        <span class="product-category">{% trans "DEMANDE DE COMMANDE" %}</span>
+        <h2>{% trans "Décrivez votre besoin" %}</h2>
+        <p>{% trans "Envoyez votre demande avec vos coordonnées. La pharmacie doit confirmer la disponibilité et les modalités avant toute commande." %}</p>
+        <a href="{% url 'home' %}#commande">
+          <span>{% trans "Faire une demande" %}</span>
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14M13 5l7 7-7 7"/>
+          </svg>
+        </a>
+      </article>
+
+      <article class="service-card fluid-glass">
+        <span class="service-icon" aria-hidden="true">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"/>
+            <polyline points="12 6 12 12 16 14"/>
+          </svg>
+        </span>
+        <span class="product-category">{% trans "SUIVI" %}</span>
+        <h2>{% trans "Suivez votre demande" %}</h2>
+        <p>{% trans "Retrouvez le statut de votre demande à l’aide de la référence reçue et du numéro de téléphone utilisé." %}</p>
+        <a href="{% url 'track_order' %}">
+          <span>{% trans "Suivre une demande" %}</span>
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14M13 5l7 7-7 7"/>
+          </svg>
+        </a>
+      </article>
+
+      <article class="service-card fluid-glass">
+        <span class="service-icon" aria-hidden="true">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+          </svg>
+        </span>
+        <span class="product-category">{% trans "CONTACT" %}</span>
+        <h2>{% trans "Une question ?" %}</h2>
+        <p>{% trans "Envoyez-nous un message pour une question sur le site ou son fonctionnement. Pour un conseil de santé, adressez-vous à un pharmacien." %}</p>
+        <a href="{% url 'contact' %}">
+          <span>{% trans "Nous contacter" %}</span>
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14M13 5l7 7-7 7"/>
+          </svg>
+        </a>
+      </article>
+    </div>
+
+    <div class="service-notice">
+      <b>{% trans "Important" %}</b>
+      <p>{% trans "Ce site ne remplace pas un avis médical. En cas d’urgence, contactez immédiatement les services d’urgence de votre région." %}</p>
+    </div>
+  </section>
+{% endblock %}

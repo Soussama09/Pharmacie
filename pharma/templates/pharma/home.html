@@ -1,0 +1,390 @@
+{% extends "pharma/base.html" %}
+{% load i18n static %}
+{% get_current_language as LANGUAGE_CODE %}
+{% block title %}{% trans "PharmaCare — Votre santé, tout près" %}{% endblock %}
+{% block description %}{% trans "Trouvez une pharmacie ouverte près de vous et envoyez une demande de commande." %}{% endblock %}
+{% block extra_head %}
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+{% endblock %}
+{% block content %}
+  <section class="hero" id="accueil">
+    <div class="hero-copy">
+      <div class="eyebrow"><span class="pulse-dot" aria-hidden="true"></span> {% trans "VOTRE SANTÉ, TOUT PRÈS" %}</div>
+      <h1>{% trans "Les bons soins," %}<br>{% trans "au" %} <span>{% trans "bon moment." %}</span></h1>
+      <p class="hero-description">{% trans "Repérez une pharmacie ouverte autour de vous et envoyez simplement votre demande de commande." %}</p>
+      <div class="hero-actions">
+        <a class="button button-primary hero-btn-main" href="#pharmacies">
+          <span>{% trans "Trouver une pharmacie" %}</span>
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14M13 5l7 7-7 7"/>
+          </svg>
+        </a>
+        <a class="button button-secondary hero-btn-sub" href="#commande">
+          <span>{% trans "Passer une commande" %}</span>
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17 17 7M7 7h10v10"/>
+          </svg>
+        </a>
+      </div>
+      <div class="hero-note">
+        <span class="shield-icon" aria-hidden="true">
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12"/>
+          </svg>
+        </span>
+        <span>{% trans "Un pharmacien confirme votre demande avant toute préparation." %}</span>
+      </div>
+    </div>
+
+    <div class="hero-visual fluid-glass" aria-label="{% trans 'Illustration de pharmacie' %}">
+      <div class="hero-presentation bento-container">
+        <div class="bento-card bento-header">
+          <div class="hero-pres-brand">
+            <span class="pres-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 5v14M5 12h14"/>
+              </svg>
+            </span>
+            <div>
+              <strong>PharmaCare Maroc</strong>
+              <small>{% trans "Réseau de soins & proximité" %}</small>
+            </div>
+          </div>
+          <span class="pres-badge-live"><span class="pulse-dot" aria-hidden="true"></span> {% trans "En direct" %}</span>
+        </div>
+
+        <div class="bento-stats-grid">
+          <div class="bento-card hero-stat-card stat-card-pharmacies">
+            <span class="hero-stat-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+            </span>
+            <div class="hero-stat-details">
+              <strong class="hero-stat-title">{% trans "+500 Pharmacies au Maroc" %}</strong>
+              <span class="hero-stat-desc">Casablanca, Rabat, Marrakech, Tanger, Fès...</span>
+            </div>
+          </div>
+
+          <div class="bento-card hero-stat-card stat-card-hours">
+            <span class="hero-stat-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 12 12 16 14"/>
+              </svg>
+            </span>
+            <div class="hero-stat-details">
+              <strong class="hero-stat-title">{% trans "Disponibilité 24/7" %}</strong>
+              <span class="hero-stat-desc">{% trans "Pharmacies de garde & urgences jour et nuit" %}</span>
+            </div>
+          </div>
+
+          <div class="bento-card hero-stat-card stat-card-verified">
+            <span class="hero-stat-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <path d="m9 12 2 2 4-4"/>
+              </svg>
+            </span>
+            <div class="hero-stat-details">
+              <strong class="hero-stat-title">{% trans "Service vérifié" %}</strong>
+              <span class="hero-stat-desc">{% trans "Contrôle pharmaceutique et conseils certifiés" %}</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bento-card bento-footer">
+          <span class="hero-footer-tag">
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            {% trans "Ordonnance sécurisée" %}
+          </span>
+          <span class="hero-footer-tag">
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            {% trans "Livraison à domicile" %}
+          </span>
+          <span class="hero-footer-tag">
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            {% trans "Conseils en ligne" %}
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="quick-facts fluid-glass" aria-label="{% trans 'Nos engagements' %}">
+    <div>
+      <span class="fact-icon" aria-hidden="true">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+          <circle cx="12" cy="10" r="3"/>
+        </svg>
+      </span>
+      <span><b>{% trans "Près de vous" %}</b><small>{% trans "Localisez les pharmacies voisines" %}</small></span>
+    </div>
+    <div>
+      <span class="fact-icon" aria-hidden="true">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="10"/>
+          <polyline points="12 6 12 12 16 14"/>
+        </svg>
+      </span>
+      <span><b>{% trans "Horaires visibles" %}</b><small>{% trans "Horaires cartographiques à confirmer par téléphone" %}</small></span>
+    </div>
+    <div>
+      <span class="fact-icon" aria-hidden="true">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M9 11l3 3L22 4"/>
+          <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+        </svg>
+      </span>
+      <span><b>{% trans "Demande simple" %}</b><small>{% trans "La pharmacie confirme la disponibilité" %}</small></span>
+    </div>
+  </section>
+
+  <section class="map-section section-wrap" id="pharmacies">
+    <div class="section-heading">
+      <div>
+        <div class="eyebrow">{% trans "AUTOUR DE VOUS" %}</div>
+        <h2>{% trans "Une pharmacie à proximité." %}</h2>
+        <p>{% trans "Recherchez une adresse ou utilisez votre position pour voir les pharmacies autour de vous." %}</p>
+      </div>
+      <span class="map-label"><span class="pulse-dot" aria-hidden="true"></span> {% trans "CARTE EN DIRECT" %}</span>
+    </div>
+
+    <div class="map-toolbar">
+      <form class="location-search" id="location-search">
+        <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"/>
+          <path d="m21 21-4.3-4.3"/>
+        </svg>
+        <label class="sr-only" for="place-query">{% trans "Ville ou adresse" %}</label>
+        <input id="place-query" type="search" value="Marrakech" placeholder="{% trans 'Ville ou adresse au Maroc' %}">
+        <button type="submit">{% trans "Rechercher" %}</button>
+      </form>
+      <button class="button button-outline" id="locate-me" type="button">
+        <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="3"/>
+          <path d="M12 2v3M12 19v3M2 12h3M19 12h3"/>
+          <circle cx="12" cy="12" r="7"/>
+        </svg>
+        <span>{% trans "Me localiser" %}</span>
+      </button>
+    </div>
+
+    <div class="city-chips-bar" id="city-chips" aria-label="{% trans 'Villes rapides' %}"></div>
+    <p class="map-status" id="map-status" role="status" aria-live="polite">{% trans "Chargement des pharmacies à proximité…" %}</p>
+    <label class="open-only-filter">
+      <input id="open-only" type="checkbox">
+      <span>{% trans "Afficher uniquement les pharmacies ouvertes ou de garde maintenant" %}</span>
+    </label>
+
+    <div class="map-layout">
+      <div id="map" role="application" aria-label="{% trans 'Carte des pharmacies à proximité' %}"></div>
+      <aside class="pharmacy-list fluid-glass" aria-label="{% trans 'Pharmacies proches' %}">
+        <div class="list-header">
+          <div>
+            <b>{% trans "Pharmacies proches" %}</b>
+            <small id="result-count">{% trans "Recherche en cours…" %}</small>
+          </div>
+          <span class="list-count" id="list-count">—</span>
+        </div>
+        <div class="pharmacy-results" id="pharmacy-results">
+          <div class="empty-result">
+            <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+            <p>{% trans "Les pharmacies trouvées autour du point choisi apparaîtront ici." %}</p>
+          </div>
+        </div>
+        <section class="saved-pharmacies" aria-labelledby="saved-pharmacies-title">
+          <h3 id="saved-pharmacies-title">{% trans "Mes pharmacies favorites" %}</h3>
+          <small>{% trans "Ces favoris restent sur cet appareil et ne sont pas synchronisés avec votre compte." %}</small>
+          <ul class="data-list" id="saved-pharmacies-list" aria-live="polite"></ul>
+        </section>
+        <div class="map-attribution">
+          {% trans "Données cartographiques" %} © <a href="https://www.esri.com/" target="_blank" rel="noreferrer">Esri</a> · <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">OpenStreetMap</a> · <a href="https://photon.komoot.io/" target="_blank" rel="noreferrer">Photon</a>
+        </div>
+      </aside>
+    </div>
+    <p class="map-disclaimer">{% trans "Les horaires de la carte proviennent de données communautaires et peuvent ne pas être à jour. La mention « de garde » est réservée aux pharmacies partenaires vérifiées. Appelez la pharmacie pour confirmer." %}</p>
+  </section>
+
+  <section class="assistant-section section-wrap" id="assistant">
+    <div class="section-heading">
+      <div>
+        <div class="eyebrow">{% trans "ASSISTANT PHARMACARE" %}</div>
+        <h2>{% trans "Une question ? Parlons-en." %}</h2>
+        <p>{% trans "Posez une question générale ou demandez des informations sur les produits, les pharmacies et les commandes." %}</p>
+      </div>
+      <span class="assistant-badge">{% trans "IA GEMINI" %}</span>
+    </div>
+    <div class="assistant-card fluid-glass" id="assistant-widget" data-endpoint="{% url 'assistant_api' %}">
+      <div class="assistant-chat-head">
+        <span class="assistant-avatar" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 5v14M5 12h14"/>
+          </svg>
+        </span>
+        <div>
+          <strong>PharmaCare {% if LANGUAGE_CODE == 'ar' %}المساعد{% elif LANGUAGE_CODE == 'en' %}Assistant{% else %}Assistant{% endif %}</strong>
+          <span>{% if LANGUAGE_CODE == 'ar' %}أسئلة عامة حول الموقع والخدمات{% elif LANGUAGE_CODE == 'en' %}General questions about the site and services{% else %}Questions générales sur le site et les services{% endif %}</span>
+        </div>
+      </div>
+      <p class="assistant-privacy">{% trans "Les messages sont transmis à Google Gemini pour générer une réponse. N’envoyez pas d’informations personnelles ou médicales. L’assistant ne diagnostique pas et ne donne ni ordonnance ni posologie." %}</p>
+      <div class="assistant-suggestions" aria-label="{% if LANGUAGE_CODE == 'ar' %}أسئلة مقترحة{% elif LANGUAGE_CODE == 'en' %}Suggested questions{% else %}Questions suggérées{% endif %}">
+        {% if LANGUAGE_CODE == 'ar' %}
+          <button type="button" class="assistant-suggestion" data-chat-suggestion="كيف أجد صيدلية مفتوحة؟">كيف أجد صيدلية مفتوحة؟</button>
+          <button type="button" class="assistant-suggestion" data-chat-suggestion="كيف أتحقق من توفر منتج؟">كيف أتحقق من توفر منتج؟</button>
+          <button type="button" class="assistant-suggestion" data-chat-suggestion="كيف أرسل طلباً للصيدلية؟">كيف أرسل طلباً للصيدلية؟</button>
+        {% elif LANGUAGE_CODE == 'en' %}
+          <button type="button" class="assistant-suggestion" data-chat-suggestion="How can I find an open pharmacy?">How can I find an open pharmacy?</button>
+          <button type="button" class="assistant-suggestion" data-chat-suggestion="How can I check product availability?">How can I check product availability?</button>
+          <button type="button" class="assistant-suggestion" data-chat-suggestion="How do I send a request to a pharmacy?">How do I send a request to a pharmacy?</button>
+        {% else %}
+          <button type="button" class="assistant-suggestion" data-chat-suggestion="Comment trouver une pharmacie ouverte ?">Comment trouver une pharmacie ouverte ?</button>
+          <button type="button" class="assistant-suggestion" data-chat-suggestion="Comment vérifier la disponibilité d’un produit ?">Comment vérifier la disponibilité d’un produit ?</button>
+          <button type="button" class="assistant-suggestion" data-chat-suggestion="Comment envoyer une demande à une pharmacie ?">Comment envoyer une demande à une pharmacie ?</button>
+        {% endif %}
+      </div>
+      <div class="assistant-messages" id="assistant-messages" role="log" aria-live="polite" aria-relevant="additions" aria-label="{% trans 'Conversation avec l’assistant' %}">
+        <p class="assistant-bubble assistant-reply">{% trans "Bienvenue ! Je peux répondre à vos questions générales et vous aider avec le site, les produits et les commandes. Pour les conseils médicaux, demandez à un pharmacien." %}</p>
+      </div>
+      <form class="assistant-form" id="assistant-form">
+        {% csrf_token %}
+        <label class="sr-only" for="assistant-input">{% trans "Votre question" %}</label>
+        <textarea id="assistant-input" maxlength="1200" rows="2" placeholder="{% trans 'Écrivez votre question…' %}" required></textarea>
+        <button type="submit" class="button button-primary">{% trans "Envoyer" %}</button>
+      </form>
+      <p class="assistant-status" id="assistant-status" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section class="order-section" id="commande">
+    <div class="order-inner">
+      <div class="order-intro">
+        <div class="eyebrow eyebrow-light">{% trans "VOTRE DEMANDE, EN QUELQUES INSTANTS" %}</div>
+        <h2>{% trans "Besoin de quelque chose ?" %}<br><span>{% trans "On s’en occupe." %}</span></h2>
+        <p>{% trans "Indiquez-nous ce qu’il vous faut et comment vous joindre. La pharmacie vous appellera pour vérifier la disponibilité et les modalités." %}</p>
+        <div class="order-steps">
+          <div><span>01</span><p><b>{% trans "Vous décrivez" %}</b><small>{% trans "Votre besoin et votre adresse" %}</small></p></div>
+          <div><span>02</span><p><b>{% trans "On vous rappelle" %}</b><small>{% trans "Pour confirmer les détails" %}</small></p></div>
+          <div><span>03</span><p><b>{% trans "Vous choisissez" %}</b><small>{% trans "Retrait ou livraison, selon disponibilité" %}</small></p></div>
+        </div>
+        <div class="privacy-note">
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+            <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+          </svg>
+          <span>{% trans "Vos informations servent uniquement à traiter cette demande." %}</span>
+        </div>
+      </div>
+
+      <div class="order-card fluid-glass">
+        <div class="form-heading">
+          <div>
+            <span class="form-kicker">{% trans "DEMANDE DE COMMANDE" %}</span>
+            <h3>{% trans "Parlons de vos besoins" %}</h3>
+          </div>
+          <span class="form-sparkle" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+              <polyline points="14 2 14 8 20 8"/>
+              <line x1="12" y1="18" x2="12" y2="12"/>
+              <line x1="9" y1="15" x2="15" y2="15"/>
+            </svg>
+          </span>
+        </div>
+
+        {% if messages %}
+          {% for message in messages %}
+            <div class="form-success" role="status">{{ message }}</div>
+          {% endfor %}
+        {% endif %}
+
+        <form method="post" class="order-form" enctype="multipart/form-data" novalidate>
+          {% csrf_token %}
+          {{ form.pharmacy_name }}
+          {{ form.pharmacy_address }}
+          {{ form.pharmacy }}
+          <p class="selected-pharmacy" id="selected-pharmacy" aria-live="polite">{% trans "Aucune pharmacie choisie — vous pouvez en sélectionner une sur la carte." %}</p>
+          <div class="form-row">
+            <div class="field">
+              <label for="{{ form.customer_name.id_for_label }}">{% trans "Votre nom" %} <span>*</span></label>
+              {{ form.customer_name }}
+              {% for error in form.customer_name.errors %}<small class="field-error">{{ error }}</small>{% endfor %}
+            </div>
+            <div class="field">
+              <label for="{{ form.phone.id_for_label }}">{% trans "Téléphone" %} <span>*</span></label>
+              {{ form.phone }}
+              {% for error in form.phone.errors %}<small class="field-error">{{ error }}</small>{% endfor %}
+            </div>
+          </div>
+          <div class="field">
+            <label for="{{ form.customer_email.id_for_label }}">{% trans "Adresse e-mail" %} <small>({% trans "facultatif" %})</small></label>
+            {{ form.customer_email }}
+            {% for error in form.customer_email.errors %}<small class="field-error">{{ error }}</small>{% endfor %}
+          </div>
+          <div class="field">
+            <label for="{{ form.address.id_for_label }}">{% trans "Adresse" %} <span>*</span></label>
+            {{ form.address }}
+            {% for error in form.address.errors %}<small class="field-error">{{ error }}</small>{% endfor %}
+          </div>
+          <div class="field">
+            <label for="{{ form.medicines.id_for_label }}">{% trans "Votre demande" %} <span>*</span></label>
+            {{ form.medicines }}
+            {% for error in form.medicines.errors %}<small class="field-error">{{ error }}</small>{% endfor %}
+          </div>
+          <div class="field">
+            <label for="{{ form.notes.id_for_label }}">{% trans "Un détail à ajouter ?" %} <small>({% trans "facultatif" %})</small></label>
+            {{ form.notes }}
+            {% for error in form.notes.errors %}<small class="field-error">{{ error }}</small>{% endfor %}
+          </div>
+          <div class="field">
+            <label for="{{ form.prescription_image.id_for_label }}">{{ form.prescription_image.label }}</label>
+            {{ form.prescription_image }}
+            {% for error in form.prescription_image.errors %}<small class="field-error">{{ error }}</small>{% endfor %}
+          </div>
+          <div class="field">
+            <label for="{{ form.prescription_consent.id_for_label }}">{{ form.prescription_consent }} {{ form.prescription_consent.label }}</label>
+            {% for error in form.prescription_consent.errors %}<small class="field-error">{{ error }}</small>{% endfor %}
+          </div>
+          <button type="submit" class="button button-primary submit-button">
+            <span>{% trans "Envoyer ma demande" %}</span>
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7"/>
+            </svg>
+          </button>
+          <p class="form-legal">{% trans "Ceci est une demande, pas une confirmation de commande. Ne partagez pas d’informations médicales sensibles dans les commentaires." %}</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-strip section-wrap fluid-glass" id="contact">
+    <span class="contact-icon" aria-hidden="true">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 5v14M5 12h14"/>
+      </svg>
+    </span>
+    <div>
+      <b>{% trans "Un conseil ou une question ?" %}</b>
+      <p>{% trans "Pour toute urgence médicale, contactez les services d’urgence de votre région." %}</p>
+    </div>
+    <a href="{% url 'contact' %}">
+      <span>{% trans "Nous écrire" %}</span>
+      <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M7 17 17 7M7 7h10v10"/>
+      </svg>
+    </a>
+  </section>
+{% endblock %}
+{% block extra_scripts %}
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="https://unpkg.com/suncalc@1.9.0/suncalc.js"></script>
+  <script src="https://unpkg.com/i18next@24.2.3/dist/umd/i18next.min.js"></script>
+  <script src="https://unpkg.com/opening_hours@3.9.0/build/opening_hours.js"></script>
+  <script src="{% static 'pharma/js/map.js' %}?v=6"></script>
+  <script src="{% static 'pharma/js/assistant.js' %}?v=2"></script>
+{% endblock %}

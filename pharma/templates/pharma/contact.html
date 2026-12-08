@@ -1,0 +1,60 @@
+{% extends "pharma/base.html" %}
+{% load i18n %}
+{% block title %}{% trans "Contact — PharmaCare" %}{% endblock %}
+{% block description %}{% trans "Contactez l’équipe PharmaCare pour une question sur le site ou nos services." %}{% endblock %}
+{% block content %}
+  <section class="page-hero">
+    <div class="page-hero-inner">
+      <div class="eyebrow"><span class="pulse-dot" aria-hidden="true"></span> {% trans "NOUS CONTACTER" %}</div>
+      <h1>{% trans "On est là" %} <span>{% trans "pour vous." %}</span></h1>
+      <p>{% trans "Une question sur le site ou nos services ? Envoyez-nous un message et nous vous répondrons dès que possible." %}</p>
+    </div>
+  </section>
+
+  <section class="page-content contact-page-content">
+    <div class="contact-side">
+      <span class="service-icon" aria-hidden="true">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2" y="4" width="20" height="16" rx="2"/>
+          <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+        </svg>
+      </span>
+      <h2>{% trans "Comment pouvons-nous vous aider ?" %}</h2>
+      <p>{% trans "Pour les horaires, le stock ou une question sur un médicament, contactez directement la pharmacie concernée depuis la carte." %}</p>
+      <a class="button button-outline" href="{% url 'home' %}#pharmacies">
+        <span>{% trans "Trouver une pharmacie" %}</span>
+        <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 12h14M13 5l7 7-7 7"/>
+        </svg>
+      </a>
+      <div class="service-notice">
+        <b>{% trans "Urgence médicale ?" %}</b>
+        <p>{% trans "Ce formulaire n’est pas destiné aux urgences. Contactez les services d’urgence de votre région." %}</p>
+      </div>
+    </div>
+
+    <div class="form-page-card fluid-glass">
+      <h2>{% trans "Écrivez-nous" %}</h2>
+      {% if messages %}
+        {% for message in messages %}<div class="form-success" role="status">{{ message }}</div>{% endfor %}
+      {% endif %}
+      <form method="post" class="order-form">
+        {% csrf_token %}
+        {% for field in form %}
+          <div class="field">
+            <label for="{{ field.id_for_label }}">{{ field.label }}{% if field.field.required %} <span>*</span>{% endif %}</label>
+            {{ field }}
+            {% for error in field.errors %}<small class="field-error">{{ error }}</small>{% endfor %}
+          </div>
+        {% endfor %}
+        <button type="submit" class="button button-primary submit-button">
+          <span>{% trans "Envoyer le message" %}</span>
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14M13 5l7 7-7 7"/>
+          </svg>
+        </button>
+        <p class="form-legal">{% trans "Vos coordonnées servent uniquement à répondre à votre message." %}</p>
+      </form>
+    </div>
+  </section>
+{% endblock %}

@@ -1,0 +1,23 @@
+{% load i18n static %}
+{% get_current_language as LANGUAGE_CODE %}
+<!doctype html>
+<html lang="{{ LANGUAGE_CODE }}" dir="{% if LANGUAGE_CODE == 'ar' %}rtl{% else %}ltr{% endif %}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f766e">
+  <title>{% trans "Catalogue hors ligne — PharmaCare" %}</title>
+  <link rel="stylesheet" href="{% static 'pharma/css/pharmacare.css' %}">
+  <link rel="stylesheet" href="{% static 'pharma/css/site.css' %}?v=4">
+</head>
+<body>
+  <main class="page-content offline-catalog" id="main-content">
+    <h1>{% trans "Catalogue hors ligne" %}</h1>
+    <p>{% trans "Copie locale en lecture seule. Les stocks peuvent avoir changé : appelez la pharmacie avant de vous déplacer." %}</p>
+    <p id="offline-catalog-status" role="status" aria-live="polite"></p>
+    <ul class="data-list" id="offline-products"></ul>
+    <a class="button button-primary" href="/">{% trans "Retour à PharmaCare" %}</a>
+  </main>
+  <script src="{% static 'pharma/js/offline-catalog.js' %}" defer></script>
+</body>
+</html>

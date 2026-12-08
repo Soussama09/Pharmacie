@@ -1,0 +1,30 @@
+{% load i18n static %}
+{% get_current_language as LANGUAGE_CODE %}
+<!doctype html>
+<html lang="{{ LANGUAGE_CODE }}" dir="{% if LANGUAGE_CODE == 'ar' %}rtl{% else %}ltr{% endif %}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="manifest" href="{% static 'pharma/manifest.webmanifest' %}">
+  <link rel="icon" href="{% static 'pharma/images/pwa-icon.svg' %}" type="image/svg+xml">
+  <meta name="description" content="{% block description %}{% trans 'Votre pharmacie de proximité : pharmacies ouvertes, demande de commande et conseils.' %}{% endblock %}">
+  <title>{% block title %}{% trans "PharmaCare — Votre santé, tout près" %}{% endblock %}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;600;700;800&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Arabic:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{% static 'pharma/css/pharmacare.css' %}">
+  <link rel="stylesheet" href="{% static 'pharma/css/site.css' %}?v=4">
+  {% block extra_head %}{% endblock %}
+</head>
+<body>
+  <a class="skip-link" href="#main-content">{% trans "Aller au contenu principal" %}</a>
+  {% include "pharma/includes/header.html" %}
+  <main id="main-content" tabindex="-1">{% block content %}{% endblock %}</main>
+  {% include "pharma/includes/footer.html" %}
+  {% block extra_scripts %}{% endblock %}
+  <script src="{% static 'pharma/js/local-tools.js' %}?v=1" defer></script>
+  <script src="{% static 'pharma/js/pwa.js' %}?v=1" defer></script>
+  <script src="{% static 'pharma/js/fluid-glass.js' %}" defer></script>
+</body>
+</html>

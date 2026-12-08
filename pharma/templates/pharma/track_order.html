@@ -1,0 +1,57 @@
+{% extends "pharma/base.html" %}
+{% load i18n %}
+{% block title %}{% trans "Suivi de commande — PharmaCare" %}{% endblock %}
+{% block description %}{% trans "Vérifiez le statut de votre demande avec votre référence de suivi et votre téléphone." %}{% endblock %}
+{% block content %}
+  <section class="page-hero">
+    <div class="page-hero-inner">
+      <div class="eyebrow"><span class="pulse-dot" aria-hidden="true"></span> {% trans "SUIVI DE VOTRE DEMANDE" %}</div>
+      <h1>{% trans "Où en est" %} <span>{% trans "votre demande ?" %}</span></h1>
+      <p>{% trans "Saisissez la référence reçue après l’envoi et le numéro de téléphone utilisé." %}</p>
+    </div>
+  </section>
+
+  <section class="page-content tracking-content">
+    <div class="tracking-card fluid-glass">
+      <span class="service-icon" aria-hidden="true">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="10"/>
+          <polyline points="12 6 12 12 16 14"/>
+        </svg>
+      </span>
+      <h2>{% trans "Retrouver ma demande" %}</h2>
+
+      <form method="post" class="order-form">
+        {% csrf_token %}
+        {% for field in form %}
+          <div class="field">
+            <label for="{{ field.id_for_label }}">{{ field.label }} <span>*</span></label>
+            {{ field }}
+            {% for error in field.errors %}<small class="field-error">{{ error }}</small>{% endfor %}
+          </div>
+        {% endfor %}
+        <button type="submit" class="button button-primary submit-button">
+          <span>{% trans "Vérifier le statut" %}</span>
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14M13 5l7 7-7 7"/>
+          </svg>
+        </button>
+      </form>
+
+      {% if searched and not order %}
+        <div class="tracking-result tracking-not-found" role="status">{% trans "Aucune demande trouvée pour ces informations. Vérifiez la référence et le téléphone puis réessayez." %}</div>
+      {% elif order %}
+        <div class="tracking-result" role="status">
+          <span class="tracking-status">{{ order.get_status_display }}</span>
+          <h3>{% trans "Votre demande a bien été retrouvée." %}</h3>
+          <p>{% trans "Référence :" %} <b>{{ order.reference }}</b></p>
+          <p>{% trans "Reçue le" %} {{ order.created_at|date:"DATETIME_FORMAT" }}.</p>
+          {% if order.total %}<p>{% trans "Total :" %} <b>{{ order.total|floatformat:2 }} MAD</b> — {{ order.get_payment_status_display }}</p>{% endif %}
+          {% if order.status == 'new' %}<p>{% trans "La pharmacie doit encore vous contacter pour confirmer la disponibilité." %}</p>{% endif %}
+        </div>
+      {% endif %}
+
+      <p class="form-legal">{% trans "Pour protéger vos informations, le suivi ne montre aucun détail sur les produits demandés." %}</p>
+    </div>
+  </section>
+{% endblock %}

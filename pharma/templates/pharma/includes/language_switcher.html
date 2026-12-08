@@ -1,0 +1,11 @@
+{% load i18n %}
+<form class="language-switcher" action="{% url 'set_language' %}" method="post">
+  {% csrf_token %}
+  <input type="hidden" name="next" value="{{ request.get_full_path }}">
+  <label class="sr-only" for="{{ switcher_id }}">{% trans "Langue" %}</label>
+  <select id="{{ switcher_id }}" name="language" aria-label="{% trans 'Langue' %}" onchange="this.form.submit()">
+    {% for language_code, language_name in LANGUAGES %}
+      <option value="{{ language_code }}"{% if language_code == LANGUAGE_CODE %} selected{% endif %}>{{ language_name }}</option>
+    {% endfor %}
+  </select>
+</form>

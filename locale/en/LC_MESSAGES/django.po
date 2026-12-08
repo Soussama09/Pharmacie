@@ -1,0 +1,838 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Votre pharmacie de proximité : pharmacies ouvertes, demande de commande et conseils."
+msgstr "Your local pharmacy: nearby pharmacies, order requests and helpful information."
+
+msgid "PharmaCare — Votre santé, tout près"
+msgstr "PharmaCare — Your health, close by"
+
+msgid "Trouvez une pharmacie ouverte près de vous et envoyez une demande de commande."
+msgstr "Find a nearby pharmacy and send an order request."
+
+msgid "VOTRE SANTÉ, TOUT PRÈS"
+msgstr "YOUR HEALTH, CLOSE BY"
+
+msgid "Les bons soins,"
+msgstr "The right care,"
+
+msgid "au"
+msgstr "at the"
+
+msgid "bon moment."
+msgstr "right time."
+
+msgid "Repérez une pharmacie ouverte autour de vous et envoyez simplement votre demande de commande."
+msgstr "Find an open pharmacy nearby and easily send your order request."
+
+msgid "Trouver une pharmacie"
+msgstr "Find a pharmacy"
+
+msgid "Passer une commande"
+msgstr "Place an order"
+
+msgid "Un pharmacien confirme votre demande avant toute préparation."
+msgstr "A pharmacist will confirm your request before preparing anything."
+
+msgid "Illustration de pharmacie"
+msgstr "Pharmacy illustration"
+
+msgid "À votre écoute"
+msgstr "Here to help"
+
+msgid "Une équipe de proximité"
+msgstr "A local team"
+
+msgid "PHARMACIE"
+msgstr "PHARMACY"
+
+msgid "Près de chez vous"
+msgstr "Close to you"
+
+msgid "Pharmacies sur la carte"
+msgstr "Pharmacies on the map"
+
+msgid "PRENDRE SOIN, EN TOUTE SIMPLICITÉ"
+msgstr "CARE MADE SIMPLE"
+
+msgid "Nos engagements"
+msgstr "Our commitments"
+
+msgid "Près de vous"
+msgstr "Near you"
+
+msgid "Localisez les pharmacies voisines"
+msgstr "Locate nearby pharmacies"
+
+msgid "Horaires visibles"
+msgstr "Opening hours"
+
+msgid "Ouvert maintenant, si renseigné"
+msgstr "Open now, when hours are available"
+
+msgid "Demande simple"
+msgstr "Simple requests"
+
+msgid "La pharmacie confirme la disponibilité"
+msgstr "The pharmacy confirms availability"
+
+msgid "AUTOUR DE VOUS"
+msgstr "NEAR YOU"
+
+msgid "Une pharmacie à proximité."
+msgstr "A pharmacy nearby."
+
+msgid "Recherchez une adresse ou utilisez votre position pour voir les pharmacies autour de vous."
+msgstr "Search for an address or use your location to see nearby pharmacies."
+
+msgid "CARTE EN DIRECT"
+msgstr "LIVE MAP"
+
+msgid "Ville ou adresse"
+msgstr "City or address"
+
+msgid "Ville ou adresse au Maroc"
+msgstr "City or address in Morocco"
+
+msgid "Rechercher"
+msgstr "Search"
+
+msgid "Me localiser"
+msgstr "Use my location"
+
+msgid "Chargement des pharmacies à proximité…"
+msgstr "Loading nearby pharmacies…"
+
+msgid "Afficher uniquement les pharmacies ouvertes maintenant"
+msgstr "Show pharmacies listed as open now"
+
+msgid "Carte des pharmacies à proximité"
+msgstr "Map of nearby pharmacies"
+
+msgid "Pharmacies proches"
+msgstr "Nearby pharmacies"
+
+msgid "Recherche en cours…"
+msgstr "Searching…"
+
+msgid "Les pharmacies trouvées autour du point choisi apparaîtront ici."
+msgstr "Pharmacies found near the selected location will appear here."
+
+msgid "Données cartographiques"
+msgstr "Map data"
+
+msgid "Les horaires et coordonnées sont issus de données cartographiques communautaires et peuvent ne pas être à jour. Appelez la pharmacie pour confirmer."
+msgstr "Opening hours and contact details come from community map data and may be out of date. Call the pharmacy to confirm."
+
+msgid "ASSISTANT PHARMACARE"
+msgstr "PHARMACARE ASSISTANT"
+
+msgid "IA GEMINI"
+msgstr "AI GEMINI"
+
+msgid "Conversation avec l’assistant"
+msgstr "Assistant conversation"
+
+msgid "Une question ? Parlons-en."
+msgstr "Have a question? Let's talk."
+
+msgid "Posez une question générale ou demandez des informations sur les produits, les pharmacies et les commandes."
+msgstr "Ask a general question or learn about products, pharmacies and orders."
+
+msgid "Les messages sont transmis à Google Gemini pour générer une réponse. N’envoyez pas d’informations personnelles ou médicales. L’assistant ne diagnostique pas et ne donne ni ordonnance ni posologie."
+msgstr "Messages are sent to Google Gemini to generate a response. Do not send personal or medical information. The assistant does not diagnose, prescribe or provide dosage instructions."
+
+msgid "Bienvenue ! Je peux répondre à vos questions générales et vous aider avec le site, les produits et les commandes. Pour les conseils médicaux, demandez à un pharmacien."
+msgstr "Welcome! I can answer general questions and help with the site, products and orders. For medical advice, please ask a pharmacist."
+
+msgid "Votre question"
+msgstr "Your question"
+
+msgid "Écrivez votre question…"
+msgstr "Type your question…"
+
+msgid "Envoyer"
+msgstr "Send"
+
+msgid "VOTRE DEMANDE, EN QUELQUES INSTANTS"
+msgstr "YOUR REQUEST, IN JUST A FEW STEPS"
+
+msgid "Besoin de quelque chose ?"
+msgstr "Need something?"
+
+msgid "On s’en occupe."
+msgstr "We can help."
+
+msgid "Indiquez-nous ce qu’il vous faut et comment vous joindre. La pharmacie vous appellera pour vérifier la disponibilité et les modalités."
+msgstr "Tell us what you need and how to reach you. The pharmacy will call to confirm availability and arrangements."
+
+msgid "Vous décrivez"
+msgstr "Tell us"
+
+msgid "Votre besoin et votre adresse"
+msgstr "What you need and your address"
+
+msgid "On vous rappelle"
+msgstr "We call you"
+
+msgid "Pour confirmer les détails"
+msgstr "To confirm the details"
+
+msgid "Vous choisissez"
+msgstr "You choose"
+
+msgid "Retrait ou livraison, selon disponibilité"
+msgstr "Pickup or delivery, subject to availability"
+
+msgid "Vos informations servent uniquement à traiter cette demande."
+msgstr "Your information is used only to process this request."
+
+msgid "DEMANDE DE COMMANDE"
+msgstr "ORDER REQUEST"
+
+msgid "Parlons de vos besoins"
+msgstr "Tell us what you need"
+
+msgid "Aucune pharmacie choisie — vous pouvez en sélectionner une sur la carte."
+msgstr "No pharmacy selected — you can choose one on the map."
+
+msgid "Votre nom"
+msgstr "Your name"
+
+msgid "Téléphone"
+msgstr "Phone"
+
+msgid "Adresse"
+msgstr "Address"
+
+msgid "Votre demande"
+msgstr "Your request"
+
+msgid "Un détail à ajouter ?"
+msgstr "Anything else to add?"
+
+msgid "facultatif"
+msgstr "optional"
+
+msgid "Envoyer ma demande"
+msgstr "Send my request"
+
+msgid "Ceci est une demande, pas une confirmation de commande. Ne partagez pas d’informations médicales sensibles dans les commentaires."
+msgstr "This is a request, not an order confirmation. Do not share sensitive medical information in the comments."
+
+msgid "Un conseil ou une question ?"
+msgstr "Need advice or have a question?"
+
+msgid "Pour toute urgence médicale, contactez les services d’urgence de votre région."
+msgstr "For a medical emergency, contact your local emergency services."
+
+msgid "Nous écrire"
+msgstr "Contact us"
+
+msgid "Catalogue — PharmaCare"
+msgstr "Catalogue — PharmaCare"
+
+msgid "Découvrez les produits du catalogue et envoyez une demande à votre pharmacie."
+msgstr "Browse the catalogue and send a request to your pharmacy."
+
+msgid "LE CATALOGUE"
+msgstr "THE CATALOGUE"
+
+msgid "Les essentiels,"
+msgstr "Everyday essentials,"
+
+msgid "près de chez vous."
+msgstr "close to home."
+
+msgid "Parcourez les produits du catalogue, renseignez-vous auprès de votre pharmacie et envoyez une demande."
+msgstr "Browse catalogue products, check with your pharmacy and send a request."
+
+msgid "Faire une demande"
+msgstr "Send a request"
+
+msgid "Rechercher un produit"
+msgstr "Search products"
+
+msgid "Rechercher un produit ou une catégorie"
+msgstr "Search for a product or category"
+
+msgid "Effacer"
+msgstr "Clear"
+
+msgid "NOTRE SÉLECTION"
+msgstr "OUR SELECTION"
+
+msgid "Pour prendre soin de vous."
+msgstr "For your everyday care."
+
+msgid "produit"
+msgstr "product"
+
+msgid "produits"
+msgstr "products"
+
+msgid "Prix à confirmer"
+msgstr "Price to be confirmed"
+
+msgid "Demander ce produit"
+msgstr "Request this product"
+
+msgid "Aucun produit ne correspond à cette recherche."
+msgstr "No products match your search."
+
+msgid "Les prix affichés sont à confirmer auprès de la pharmacie. La disponibilité des produits est également à vérifier; les médicaments soumis à prescription nécessitent une ordonnance valide."
+msgstr "Prices must be confirmed with the pharmacy. Product availability must also be checked; prescription medicines require a valid prescription."
+
+msgid "Contact — PharmaCare"
+msgstr "Contact — PharmaCare"
+
+msgid "Contactez l’équipe PharmaCare pour une question sur le site ou nos services."
+msgstr "Contact the PharmaCare team with questions about the site or our services."
+
+msgid "NOUS CONTACTER"
+msgstr "CONTACT US"
+
+msgid "On est là"
+msgstr "We're here"
+
+msgid "pour vous."
+msgstr "for you."
+
+msgid "Une question sur le site ou nos services ? Envoyez-nous un message et nous vous répondrons dès que possible."
+msgstr "Have a question about the site or our services? Send us a message and we'll get back to you as soon as possible."
+
+msgid "Comment pouvons-nous vous aider ?"
+msgstr "How can we help?"
+
+msgid "Pour les horaires, le stock ou une question sur un médicament, contactez directement la pharmacie concernée depuis la carte."
+msgstr "For opening hours, stock or questions about a medicine, contact the pharmacy directly from the map."
+
+msgid "Urgence médicale ?"
+msgstr "Medical emergency?"
+
+msgid "Ce formulaire n’est pas destiné aux urgences. Contactez les services d’urgence de votre région."
+msgstr "This form is not for emergencies. Contact your local emergency services."
+
+msgid "Écrivez-nous"
+msgstr "Write to us"
+
+msgid "Envoyer le message"
+msgstr "Send message"
+
+msgid "Vos coordonnées servent uniquement à répondre à votre message."
+msgstr "Your contact details are used only to reply to your message."
+
+msgid "ESPACE PERSONNEL"
+msgstr "ACCOUNT"
+
+msgid "Bienvenue,"
+msgstr "Welcome,"
+
+msgid "Retrouvez ici l’état de votre accès et les informations importantes."
+msgstr "Here you can review your account and important information."
+
+msgid "Administrateur"
+msgstr "Administrator"
+
+msgid "Client"
+msgstr "Customer"
+
+msgid "Statut"
+msgstr "Status"
+
+msgid "Accès complet à la gestion de la pharmacie"
+msgstr "Full access to pharmacy management"
+
+msgid "Accès au suivi et au compte client"
+msgstr "Access to your account and order tracking"
+
+msgid "Dernière connexion"
+msgstr "Last login"
+
+msgid "Première connexion"
+msgstr "First login"
+
+msgid "Retour au site"
+msgstr "Back to site"
+
+msgid "Se déconnecter"
+msgstr "Log out"
+
+msgid "Demandes"
+msgstr "Requests"
+
+msgid "Messages"
+msgstr "Messages"
+
+msgid "Oui"
+msgstr "Yes"
+
+msgid "Non"
+msgstr "No"
+
+msgid "Accès"
+msgstr "Access"
+
+msgid "Demandes récentes"
+msgstr "Recent requests"
+
+msgid "Pharmacie :"
+msgstr "Pharmacy:"
+
+msgid "Non choisie"
+msgstr "Not selected"
+
+msgid "Aucune demande pour le moment."
+msgstr "No requests yet."
+
+msgid "Messages de contact"
+msgstr "Contact messages"
+
+msgid "Aucun message reçu."
+msgstr "No messages received."
+
+msgid "Commandes récentes"
+msgstr "Recent orders"
+
+msgid "Aucune commande pour le moment."
+msgstr "No orders yet."
+
+msgid "Produits"
+msgstr "Products"
+
+msgid "Catalogue produits"
+msgstr "Product catalogue"
+
+msgid "Ajoutez des produits, modifiez leurs descriptions et images, ou mettez-les en visibilité."
+msgstr "Add products, update their descriptions and images, or change their visibility."
+
+msgid "Ajouter un produit"
+msgstr "Add a product"
+
+msgid "Gérer les produits"
+msgstr "Manage products"
+
+msgid "Modifier"
+msgstr "Edit"
+
+msgid "Aucun produit enregistré."
+msgstr "No products have been added yet."
+
+msgid "Suivi de commande — PharmaCare"
+msgstr "Order tracking — PharmaCare"
+
+msgid "Vérifiez le statut de votre demande avec votre référence de suivi et votre téléphone."
+msgstr "Check your request status using your reference and phone number."
+
+msgid "SUIVI DE VOTRE DEMANDE"
+msgstr "TRACK YOUR REQUEST"
+
+msgid "Où en est"
+msgstr "What's happening with"
+
+msgid "votre demande ?"
+msgstr "your request?"
+
+msgid "Saisissez la référence reçue après l’envoi et le numéro de téléphone utilisé."
+msgstr "Enter the reference you received and the phone number used for your request."
+
+msgid "Retrouver ma demande"
+msgstr "Find my request"
+
+msgid "Vérifier le statut"
+msgstr "Check status"
+
+msgid "Aucune demande trouvée pour ces informations. Vérifiez la référence et le téléphone puis réessayez."
+msgstr "No request found with these details. Check the reference and phone number, then try again."
+
+msgid "Votre demande a bien été retrouvée."
+msgstr "Your request was found."
+
+msgid "Référence :"
+msgstr "Reference:"
+
+msgid "Reçue le"
+msgstr "Received"
+
+msgid "La pharmacie doit encore vous contacter pour confirmer la disponibilité."
+msgstr "The pharmacy still needs to contact you to confirm availability."
+
+msgid "Pour protéger vos informations, le suivi ne montre aucun détail sur les produits demandés."
+msgstr "To protect your information, tracking does not show details about requested products."
+
+msgid "Nos services — PharmaCare"
+msgstr "Our services — PharmaCare"
+
+msgid "Découvrez les services proposés par PharmaCare et contactez une pharmacie de proximité."
+msgstr "Explore PharmaCare services and contact a nearby pharmacy."
+
+msgid "NOS SERVICES"
+msgstr "OUR SERVICES"
+
+msgid "Un accompagnement"
+msgstr "Local"
+
+msgid "de proximité."
+msgstr "care."
+
+msgid "Des informations utiles pour trouver une pharmacie et lui transmettre votre demande."
+msgstr "Helpful information to find a pharmacy and send your request."
+
+msgid "LOCALISATION"
+msgstr "LOCATION"
+
+msgid "Pharmacies près de vous"
+msgstr "Pharmacies near you"
+
+msgid "Consultez la carte, cherchez une ville et repérez les pharmacies répertoriées à proximité. Les horaires s’affichent quand ils sont disponibles."
+msgstr "Browse the map, search a city and find listed pharmacies nearby. Hours are shown when available."
+
+msgid "Voir la carte"
+msgstr "View the map"
+
+msgid "Décrivez votre besoin"
+msgstr "Tell us what you need"
+
+msgid "Envoyez votre demande avec vos coordonnées. La pharmacie doit confirmer la disponibilité et les modalités avant toute commande."
+msgstr "Send your request and contact details. The pharmacy must confirm availability and arrangements before any order."
+
+msgid "SUIVI"
+msgstr "TRACKING"
+
+msgid "Suivez votre demande"
+msgstr "Track your request"
+
+msgid "Retrouvez le statut de votre demande à l’aide de la référence reçue et du numéro de téléphone utilisé."
+msgstr "Check your request status using the reference you received and the phone number used."
+
+msgid "Suivre une demande"
+msgstr "Track a request"
+
+msgid "CONTACT"
+msgstr "CONTACT"
+
+msgid "Une question ?"
+msgstr "Have a question?"
+
+msgid "Envoyez-nous un message pour une question sur le site ou son fonctionnement. Pour un conseil de santé, adressez-vous à un pharmacien."
+msgstr "Message us with questions about the site. For health advice, speak with a pharmacist."
+
+msgid "Nous contacter"
+msgstr "Contact us"
+
+msgid "Important"
+msgstr "Important"
+
+msgid "Ce site ne remplace pas un avis médical. En cas d’urgence, contactez immédiatement les services d’urgence de votre région."
+msgstr "This site does not replace medical advice. In an emergency, contact your local emergency services immediately."
+
+msgid "ACCÈS SÉCURISÉ"
+msgstr "SECURE ACCESS"
+
+msgid "Connectez-vous à votre espace PharmaCare pour suivre vos demandes et gérer les commandes."
+msgstr "Sign in to PharmaCare to track your requests and manage orders."
+
+msgid "IDENTIFICATION"
+msgstr "SIGN IN"
+
+msgid "Utilisez votre compte PharmaCare pour accéder à votre espace."
+msgstr "Sign in to access your PharmaCare account."
+
+msgid "Se connecter"
+msgstr "Sign in"
+
+msgid "Pas encore de compte ?"
+msgstr "Don't have an account yet?"
+
+msgid "Créer un compte"
+msgstr "Create an account"
+
+msgid "Créez votre compte client PharmaCare."
+msgstr "Create your PharmaCare customer account."
+
+msgid "NOUVEAU COMPTE"
+msgstr "NEW ACCOUNT"
+
+msgid "Créer un"
+msgstr "Create an"
+
+msgid "compte"
+msgstr "account"
+
+msgid "Inscrivez-vous pour accéder à votre espace client."
+msgstr "Register to access your customer account."
+
+msgid "INSCRIPTION"
+msgstr "REGISTRATION"
+
+msgid "Créer mon compte"
+msgstr "Create my account"
+
+msgid "Vous avez déjà un compte ?"
+msgstr "Already have an account?"
+
+msgid "Accueil PharmaCare"
+msgstr "PharmaCare home"
+
+msgid "Navigation principale"
+msgstr "Main navigation"
+
+msgid "Pharmacies"
+msgstr "Pharmacies"
+
+msgid "Catalogue"
+msgstr "Catalogue"
+
+msgid "Services"
+msgstr "Services"
+
+msgid "Contact"
+msgstr "Contact"
+
+msgid "Menu"
+msgstr "Menu"
+
+msgid "Navigation mobile"
+msgstr "Mobile navigation"
+
+msgid "Suivi de commande"
+msgstr "Order tracking"
+
+msgid "Mon espace"
+msgstr "My account"
+
+msgid "Déconnexion"
+msgstr "Log out"
+
+msgid "Connexion"
+msgstr "Sign in"
+
+msgid "Langue"
+msgstr "Language"
+
+msgid "© %(year)s PharmaCare · Prenez soin de vous."
+msgstr "© %(year)s PharmaCare · Take care."
+
+msgid "Fait avec soin au Maroc"
+msgstr "Made with care in Morocco"
+
+msgid "Nom d’utilisateur ou adresse e-mail"
+msgstr "Username or email address"
+
+msgid "Mot de passe"
+msgstr "Password"
+
+msgid "Adresse e-mail"
+msgstr "Email address"
+
+msgid "vous@exemple.com"
+msgstr "you@example.com"
+
+msgid "Nom d’utilisateur"
+msgstr "Username"
+
+msgid "Confirmer le mot de passe"
+msgstr "Confirm password"
+
+msgid "Cette adresse e-mail est réservée à l’administrateur."
+msgstr "This email address is reserved for the administrator."
+
+msgid "Cette adresse e-mail est déjà utilisée."
+msgstr "This email address is already in use."
+
+msgid "Nom complet"
+msgstr "Full name"
+
+msgid "Informations complémentaires"
+msgstr "Additional information"
+
+msgid "Ex. Sara El Amrani"
+msgstr "e.g. Sara El Amrani"
+
+msgid "06 00 00 00 00"
+msgstr "06 00 00 00 00"
+
+msgid "Quartier, rue et ville au Maroc"
+msgstr "District, street and city in Morocco"
+
+msgid "Nom du produit et quantité souhaitée"
+msgstr "Product name and requested quantity"
+
+msgid "Détails utiles pour préparer votre demande (facultatif)"
+msgstr "Helpful details for your request (optional)"
+
+msgid "Sujet"
+msgstr "Subject"
+
+msgid "Message"
+msgstr "Message"
+
+msgid "Écrivez votre message ici…"
+msgstr "Write your message here…"
+
+msgid "Référence de suivi"
+msgstr "Tracking reference"
+
+msgid "Ex. 2f1c…"
+msgstr "e.g. 2f1c…"
+
+msgid "Téléphone utilisé pour la demande"
+msgstr "Phone number used for the request"
+
+msgid "référence de suivi"
+msgstr "tracking reference"
+
+msgid "nom complet"
+msgstr "full name"
+
+msgid "téléphone"
+msgstr "phone"
+
+msgid "adresse de livraison"
+msgstr "address"
+
+msgid "produits souhaités"
+msgstr "requested products"
+
+msgid "informations complémentaires"
+msgstr "additional information"
+
+msgid "pharmacie choisie"
+msgstr "selected pharmacy"
+
+msgid "adresse de la pharmacie choisie"
+msgstr "selected pharmacy address"
+
+msgid "compte client"
+msgstr "customer account"
+
+msgid "statut"
+msgstr "status"
+
+msgid "date de la demande"
+msgstr "request date"
+
+msgid "demande de commande"
+msgstr "order request"
+
+msgid "demandes de commande"
+msgstr "order requests"
+
+msgid "date du message"
+msgstr "message date"
+
+msgid "message de contact"
+msgstr "contact message"
+
+msgid "messages de contact"
+msgstr "contact messages"
+
+msgid "nom du produit"
+msgstr "product name"
+
+msgid "nom anglais"
+msgstr "English name"
+
+msgid "catégorie"
+msgstr "category"
+
+msgid "catégorie anglaise"
+msgstr "English category"
+
+msgid "description"
+msgstr "description"
+
+msgid "description anglaise"
+msgstr "English description"
+
+msgid "illustration du produit"
+msgstr "Product illustration"
+
+msgid "Chemin vers une image du dossier static/pharma, par exemple pharma/images/products/sunscreen.svg."
+msgstr "Path to an image in static/pharma, for example pharma/images/products/sunscreen.svg."
+
+msgid "icône"
+msgstr "icon"
+
+msgid "prix (MAD)"
+msgstr "price (MAD)"
+
+msgid "visible dans le catalogue"
+msgstr "visible in catalogue"
+
+msgid "date de création"
+msgstr "creation date"
+
+msgid "dernière modification"
+msgstr "last updated"
+
+msgid "Nouvelle"
+msgstr "New"
+
+msgid "Contactée"
+msgstr "Contacted"
+
+msgid "Terminée"
+msgstr "Completed"
+
+msgid "Identifiants incorrects. Vérifiez votre nom d’utilisateur ou votre adresse e-mail."
+msgstr "Incorrect credentials. Check your username or email address."
+
+msgid "Accédez à votre espace client ou administrateur."
+msgstr "Access your customer or administrator account."
+
+msgid "Mon espace client"
+msgstr "My account"
+
+msgid "Espace administrateur"
+msgstr "Administrator dashboard"
+
+msgid "Message invalide."
+msgstr "Invalid message."
+
+msgid "Conversation invalide."
+msgstr "Invalid conversation."
+
+msgid "Envoyez une question pour continuer."
+msgstr "Send a question to continue."
+
+msgid "Assistant non configuré. Ajoutez GEMINI_API_KEY dans les variables d’environnement du serveur."
+msgstr "Assistant is not configured. Add GEMINI_API_KEY to the server environment variables."
+
+msgid "Trop de questions en peu de temps. Réessayez dans une minute."
+msgstr "Too many questions in a short time. Please try again in a minute."
+
+msgid "Limite IA atteinte. Réessayez plus tard."
+msgstr "AI usage limit reached. Please try again later."
+
+msgid "Assistant temporairement indisponible."
+msgstr "The assistant is temporarily unavailable."
+
+msgid "Connexion à l’assistant impossible. Réessayez plus tard."
+msgstr "Could not connect to the assistant. Please try again later."
+
+msgid "Réponse IA invalide. Réessayez plus tard."
+msgstr "Invalid AI response. Please try again later."
+
+msgid "L’assistant n’a pas pu répondre à cette question."
+msgstr "The assistant could not answer this question."
+
+msgid "Votre demande a bien été envoyée. Gardez cette référence pour suivre votre demande : %(reference)s."
+msgstr "Your request has been sent. Keep this reference to track it: %(reference)s."
+
+msgid "Votre message a bien été envoyé. Merci de nous avoir contactés."
+msgstr "Your message has been sent. Thank you for contacting us."
+
+msgid "Coordonnées de recherche invalides."
+msgstr "Invalid search coordinates."
+
+msgid "La recherche des pharmacies est disponible au Maroc."
+msgstr "Pharmacy search is available in Morocco."
+
+msgid "Le service cartographique est temporairement indisponible."
+msgstr "The map service is temporarily unavailable."

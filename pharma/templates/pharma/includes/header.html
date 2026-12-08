@@ -1,0 +1,80 @@
+{% load i18n %}
+{% with current_url=request.resolver_match.url_name %}
+<header class="site-header fluid-glass">
+  <a class="brand" href="{% url 'home' %}#accueil" aria-label="{% trans 'Accueil PharmaCare' %}">
+    <span class="brand-mark" aria-hidden="true">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 5v14M5 12h14"/>
+      </svg>
+    </span>
+    <span class="brand-text">pharma<span class="brand-light">care</span></span>
+  </a>
+
+  <nav class="main-nav" aria-label="{% trans 'Navigation principale' %}">
+    <a href="{% url 'home' %}#pharmacies" {% if current_url == 'home' %}class="is-active" aria-current="page"{% endif %}>{% trans "Pharmacies" %}</a>
+    <a href="{% url 'catalogue' %}" {% if current_url == 'catalogue' %}class="is-active" aria-current="page"{% endif %}>{% trans "Catalogue" %}</a>
+    <a href="{% url 'cart' %}" class="nav-cart-link{% if current_url == 'cart' %} is-active{% endif %}" {% if current_url == 'cart' %}aria-current="page"{% endif %}>
+      <span>{% trans "Panier" %}</span>
+      {% if cart_count %}<span class="cart-badge" aria-label="{{ cart_count }} {% trans 'articles' %}">{{ cart_count }}</span>{% endif %}
+    </a>
+    <a href="{% url 'services' %}" {% if current_url == 'services' %}class="is-active" aria-current="page"{% endif %}>{% trans "Services" %}</a>
+    <a href="{% url 'track_order' %}" {% if current_url == 'track_order' %}class="is-active" aria-current="page"{% endif %}>{% trans "Suivi de commande" %}</a>
+    <a href="{% url 'contact' %}" {% if current_url == 'contact' %}class="is-active" aria-current="page"{% endif %}>{% trans "Contact" %}</a>
+  </nav>
+
+  <div class="desktop-language-switcher">
+    {% include "pharma/includes/language_switcher.html" with switcher_id="desktop-language-choice" %}
+  </div>
+
+  <details class="mobile-menu">
+    <summary>
+      <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <line x1="4" y1="6" x2="20" y2="6"/>
+        <line x1="4" y1="12" x2="20" y2="12"/>
+        <line x1="4" y1="18" x2="20" y2="18"/>
+      </svg>
+      <span>{% trans "Menu" %}</span>
+    </summary>
+    <nav class="mobile-menu-links" aria-label="{% trans 'Navigation mobile' %}">
+      <a href="{% url 'home' %}#pharmacies" {% if current_url == 'home' %}class="is-active"{% endif %}>{% trans "Pharmacies" %}</a>
+      <a href="{% url 'catalogue' %}" {% if current_url == 'catalogue' %}class="is-active"{% endif %}>{% trans "Catalogue" %}</a>
+      <a href="{% url 'cart' %}" class="nav-cart-link{% if current_url == 'cart' %} is-active{% endif %}">
+        <span>{% trans "Panier" %}</span>
+        {% if cart_count %}<span class="cart-badge">{{ cart_count }}</span>{% endif %}
+      </a>
+      <a href="{% url 'services' %}" {% if current_url == 'services' %}class="is-active"{% endif %}>{% trans "Services" %}</a>
+      <a href="{% url 'track_order' %}" {% if current_url == 'track_order' %}class="is-active"{% endif %}>{% trans "Suivi de commande" %}</a>
+      <a href="{% url 'contact' %}" {% if current_url == 'contact' %}class="is-active"{% endif %}>{% trans "Contact" %}</a>
+      <div class="mobile-menu-divider" aria-hidden="true"></div>
+      {% include "pharma/includes/language_switcher.html" with switcher_id="mobile-language-choice" %}
+      <div class="mobile-menu-divider" aria-hidden="true"></div>
+      {% if user.is_authenticated %}
+        <a href="{% if user.is_staff %}{% url 'admin_dashboard' %}{% else %}{% url 'user_dashboard' %}{% endif %}">{% trans "Mon espace" %}</a>
+        <a href="{% url 'logout' %}">{% trans "Déconnexion" %}</a>
+      {% else %}
+        <a href="{% url 'user_login' %}">{% trans "Connexion" %}</a>
+        <a href="{% url 'register' %}">{% trans "Créer un compte" %}</a>
+      {% endif %}
+    </nav>
+  </details>
+
+  {% if user.is_authenticated %}
+    <a class="header-cta header-cta-desktop" href="{% if user.is_staff %}{% url 'admin_dashboard' %}{% else %}{% url 'user_dashboard' %}{% endif %}">
+      <span>{% trans "Mon espace" %}</span>
+      <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M7 17 17 7M7 7h10v10"/>
+      </svg>
+    </a>
+  {% else %}
+    <div class="header-auth-actions">
+      <a class="header-link" href="{% url 'user_login' %}">{% trans "Connexion" %}</a>
+      <a class="header-cta" href="{% url 'register' %}">
+        <span>{% trans "Créer un compte" %}</span>
+        <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 12h14M13 5l7 7-7 7"/>
+        </svg>
+      </a>
+    </div>
+  {% endif %}
+</header>
+{% endwith %}

@@ -1,0 +1,88 @@
+{% extends "pharma/base.html" %}
+{% load i18n %}
+{% block title %}{% trans "Panier — PharmaCare" %}{% endblock %}
+{% block description %}{% trans "Vérifiez les produits choisis et envoyez votre commande." %}{% endblock %}
+{% block content %}
+  <section class="page-hero">
+    <div class="page-hero-inner">
+      <div class="eyebrow"><span class="pulse-dot" aria-hidden="true"></span> {% trans "VOTRE PANIER" %}</div>
+      <h1>{% trans "Vos produits," %} <span>{% trans "prêts à partir." %}</span></h1>
+      <p>{% trans "Le paiement se fait à la livraison, en espèces. La pharmacie confirme la préparation avant le départ." %}</p>
+    </div>
+  </section>
+
+  <section class="page-content">
+    {% if messages %}
+      {% for message in messages %}
+        <div class="form-success" role="status">{{ message }}</div>
+      {% endfor %}
+    {% endif %}
+
+    {% if lines %}
+      <div class="cart-layout">
+        <div class="dashboard-panel fluid-glass">
+          <h3>{% trans "Produits" %}</h3>
+          <form method="post" action="{% url 'update_cart' %}">
+            {% csrf_token %}
+            <input type="hidden" name="action" value="update">
+            {% for line in lines %}
+              <div class="cart-line">
+                <div>
+                  <strong>{% if LANGUAGE_CODE == 'ar' and line.product.name_ar %}{{ line.product.name_ar }}{% elif LANGUAGE_CODE == 'en' and line.product.name_en %}{{ line.product.name_en }}{% else %}{{ line.product.name }}{% endif %}</strong>
+                  <small>{{ line.product.price|floatformat:2 }} MAD · {{ line.product.stock }} {% trans "en stock" %}</small>
+                </div>
+                <label class="sr-only" for="qty-{{ line.product.pk }}">{% trans "Quantité" %}</label>
+                <input id="qty-{{ line.product.pk }}" class="qty-input" type="number" min="1" max="{{ line.product.stock }}" name="qty_{{ line.product.pk }}" value="{{ line.quantity }}">
+                <b>{{ line.line_total|floatformat:2 }} MAD</b>
+              </div>
+            {% endfor %}
+            <p class="cart-total">{% trans "Total" %} <b>{{ total|floatformat:2 }} MAD</b></p>
+            <button type="submit" class="button button-outline">{% trans "Mettre à jour" %}</button>
+          </form>
+
+          <div class="cart-remove-list">
+            {% for line in lines %}
+              <form method="post" action="{% url 'update_cart' %}" class="cart-remove">
+                {% csrf_token %}
+                <input type="hidden" name="action" value="remove">
+                <input type="hidden" name="product_id" value="{{ line.product.pk }}">
+                <button type="submit" class="text-link">{% trans "Retirer" %} {{ line.product.name }}</button>
+              </form>
+            {% endfor %}
+          </div>
+        </div>
+
+        <div class="form-page-card fluid-glass">
+          <h2>{% trans "Livraison" %}</h2>
+          <form method="post" class="order-form" enctype="multipart/form-data" novalidate>
+            {% csrf_token %}
+            {% for field in form %}
+              <div class="field">
+                <label for="{{ field.id_for_label }}">{{ field.label }}{% if field.field.required %} <span>*</span>{% endif %}</label>
+                {{ field }}
+                {% for error in field.errors %}<small class="field-error">{{ error }}</small>{% endfor %}
+              </div>
+            {% endfor %}
+            <p class="form-legal">{% trans "Paiement à la livraison, en espèces. Le règlement par carte n’est pas encore disponible." %}</p>
+            <button type="submit" class="button button-primary submit-button">
+              <span>{% trans "Valider la commande" %}</span>
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"/>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    {% else %}
+      <div class="empty-result fluid-glass" style="border-radius: var(--radius-xl);">
+        <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="9" cy="21" r="1"/>
+          <circle cx="20" cy="21" r="1"/>
+          <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+        </svg>
+        <p>{% trans "Votre panier est vide." %}</p>
+        <a class="button button-primary" href="{% url 'catalogue' %}">{% trans "Voir le catalogue" %}</a>
+      </div>
+    {% endif %}
+  </section>
+{% endblock %}

@@ -1,0 +1,28 @@
+{% extends "pharma/base.html" %}
+{% load i18n %}
+{% block title %}{% trans "Noter une pharmacie" %} | PharmaCare{% endblock %}
+{% block content %}
+  <section class="page-hero">
+    <div class="page-hero-inner">
+      <div class="eyebrow"><span class="pulse-dot" aria-hidden="true"></span> {% trans "VOTRE AVIS" %}</div>
+      <h1>{% trans "Noter" %} <span>{{ order.pharmacy.name }}</span></h1>
+      <p>{% trans "Votre note sera visible après modération. Seule la moyenne des notes approuvées est affichée publiquement." %}</p>
+    </div>
+  </section>
+  <section class="page-content">
+    <div class="form-page-card fluid-glass">
+      <form method="post" class="order-form">
+        {% csrf_token %}
+        {% for error in form.non_field_errors %}<small class="field-error">{{ error }}</small>{% endfor %}
+        {% for field in form %}
+          <div class="field">
+            <label for="{{ field.id_for_label }}">{{ field.label }}</label>
+            {{ field }}
+            {% for error in field.errors %}<small class="field-error">{{ error }}</small>{% endfor %}
+          </div>
+        {% endfor %}
+        <button type="submit" class="button button-primary">{% trans "Envoyer pour modération" %}</button>
+      </form>
+    </div>
+  </section>
+{% endblock %}
